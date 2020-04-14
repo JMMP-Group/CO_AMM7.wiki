@@ -1,4 +1,4 @@
-@awise 01-04-20
+[@anwiseNOCL](https://github.com/anwiseNOCL) 01-04-20
 
 - Cloned repo on Archer and used setup script. Creates a test directory alongside AMM7_zgr with compiled NEMO inside. Changes to be copied to AMM7_zgr for committing and pushing back to repo.
 - Within userdef_istate the depth dependent temperature and salinity are initialised with horizontally uniform profiles. Four different cases exist for the profiles (case 1:on-shelf summer, 2:on-shelf winter, 3:off-shelf summer, 4:off-shelf winter). The data for these profiles are fitted to the model grid with 3rd order spline interpolation. To check that this spline fitting isn't generating currents that get in the way of assessing the performance of different vertical coordinates a 5th case has been added that applies the temp and salinity using smooth exponential functions i.e. a * exp(-b*z) + c, which represent the on-shelf summer profiles. The upshot is that the errors induced by cases 1 and 5 appear to be of the same order and so using spline fitting should be fine. 
