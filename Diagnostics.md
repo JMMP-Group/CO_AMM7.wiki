@@ -3,7 +3,7 @@
 Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr ensemble. 
 
 ### Pressure Gradient Testing
-- Time evolution of max( ( u**2 + v**2)**0.5 )
+- Time evolution of `np.max( ( u**2 + v**2 )**0.5 )`
 - ...
 
 ### Re-analysis
