@@ -6,4 +6,5 @@ As part of the JMMP 2019/20 workplan we are planning to test shelf developments 
 
 The following pages will _hopefully_ document experiment design and analyses, along with thoughts, issues and tasks relating to optimising the vertical coordinates for the North West European Shelf model.
 
+There is also a [project](https://github.com/orgs/JMMP-Group/projects/1) page to keep track of issues and progress.
 
