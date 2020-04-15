@@ -3,6 +3,7 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 ### Pressure Gradient Testing
 - Time evolution of `np.max( ( u**2 + v**2 )**0.5 )`
 - Velocity errors relative to mean flow (make use of MIN and MAX in the XML output control files)
+- Time evolution of basin averaged Kinetic Energy
 - ...
 
 ### Re-analysis
