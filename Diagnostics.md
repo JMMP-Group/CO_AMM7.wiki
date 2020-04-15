@@ -7,7 +7,9 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 - ...
 
 ### Re-analysis
-- Time evolution of cross shelf transport (
+- Time evolution of cross shelf transport ([@jdha](https://github.com/jdha) particularly interested in Ekman drain)
+- ...
 
 ### Other
 - Time step limits for each `domain_cfg`
+- ...
