@@ -1,4 +1,4 @@
-The idea of this wiki page is to collect thoughts and ideas in one place. If these become bona fide tasks then raise a ticket under [issues](https://github.com/JMMP-Group/AMM7_zgr/issues) so they can be tracked.
+This wiki page is to collect thoughts and ideas in one place. If these become bona fide tasks then raise a ticket under [issues](https://github.com/JMMP-Group/AMM7_zgr/issues) so they can be tracked.
 
 Initial Thoughts: Skype with [@jdha](https://github.com/jdha) and [@anwiseNOCL](https://github.com/anwiseNOCL) on 13-03-20
 
