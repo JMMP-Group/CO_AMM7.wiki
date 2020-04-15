@@ -2,6 +2,6 @@
 
 * [Home](https://github.com/JMMP-Group/AMM7_zgr/wiki)
 * [Experiment Design](https://github.com/JMMP-Group/AMM7_zgr/wiki/Experiment)
-* [Progress](https://github.com/JMMP-Group/AMM7_zgr/wiki/Progress)
-* [Tasks](https://github.com/JMMP-Group/AMM7_zgr/wiki/Tasks)
+* [Tasks](https://github.com/JMMP-Group/AMM7_zgr/wiki/Thoughts)
 * [Diagnostics](https://github.com/JMMP-Group/AMM7_zgr/wiki/Diagnostics)
+* [Progress](https://github.com/JMMP-Group/AMM7_zgr/wiki/Progress)
