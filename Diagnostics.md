@@ -1,1 +1,13 @@
 ## Diagnostics
+
+Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr ensemble. 
+
+### Pressure Gradient Testing
+- Time evolution of max( ( u**2 + v**2)**0.5 )
+- ...
+
+### Re-analysis
+- Time evolution of cross shelf transport (
+
+### Other
+- Time step limits for each `domain_cfg`
