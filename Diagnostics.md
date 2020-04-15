@@ -7,12 +7,15 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 
 ### Re-analysis
 - Time evolution of cross shelf transport ([@jdha](https://github.com/jdha) particularly interested in Ekman drain)
+- Slope current variability
+- Overflow across the Wyville Thomson Ridge into the Rockall Trough ([@oceandie](https://github.com/oceandie) particularly interested in overflows and cascading)
 - ...
 
 ### Skill Assessment:
 - Tidal performance: harmonic analysis and comparison against NW European shelf gauges.
 - SST performance: different? levels of mixing at the shelf edge would modify shelf edge SST
 - Assessment against old (2012?) FASTNEt shelfedge moorings?
+- MLD: assessment against climatology? 
 
 
 ### Other
