@@ -9,6 +9,12 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 - Time evolution of cross shelf transport ([@jdha](https://github.com/jdha) particularly interested in Ekman drain)
 - ...
 
+### Skill Assessment:
+- Tidal performance: harmonic analysis and comparison against NW European shelf gauges.
+- SST performance: different? levels of mixing at the shelf edge would modify shelf edge SST
+- Assessment against old (2012?) FASTNEt shelfedge moorings?
+
+
 ### Other
 - Time step limits for each `domain_cfg`
 - ...
