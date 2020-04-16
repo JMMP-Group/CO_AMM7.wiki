@@ -3,13 +3,14 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 ### Pressure Gradient Testing
 - Time evolution of `np.max( ( u**2 + v**2 )**0.5 )`
 - Velocity errors relative to mean flow (make use of MIN and MAX in the XML output control files)
-- Time evolution of basin averaged Kinetic Energy
+- Time evolution of basin averaged kinetic energy
 - ...
 
 ### Re-analysis
 - Time evolution of cross shelf transport ([@jdha](https://github.com/jdha) particularly interested in Ekman drain)
 - Slope current variability
 - Overflow across the Wyville Thomson Ridge into the Rockall Trough ([@oceandie](https://github.com/oceandie) particularly interested in overflows and cascading)
+- Water masses (e.g. issue with Mediterranean water in O'Dea et al. 2017) 
 - ...
 
 ### Skill Assessment:
