@@ -22,4 +22,5 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 
 ### Other
 - Time step limits for each `domain_cfg`
+- Sensitivity of lateral viscosity and PGE
 - ...
