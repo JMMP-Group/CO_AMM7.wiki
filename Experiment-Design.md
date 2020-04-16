@@ -11,9 +11,9 @@ Idea of Ensemble run with a generic input data set that is interpolated at run t
 
 Four test cases:
 
--Summer on shelf
--Summer off shelf
--Winter on shelf
--Winter off shelf
+- Summer on shelf
+- Summer off shelf
+- Winter on shelf
+- Winter off shelf
 
 ## Re-analysis
