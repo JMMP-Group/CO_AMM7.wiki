@@ -4,6 +4,7 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 - Time evolution of `np.max( ( u**2 + v**2 )**0.5 )`
 - Velocity errors relative to mean flow (make use of MIN and MAX in the XML output control files)
 - Time evolution of basin averaged kinetic energy
+- Time evolution of kinetic energy averaged over different depth ranges
 - ...
 
 ### Re-analysis
@@ -11,6 +12,8 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 - Slope current variability
 - Overflow across the Wyville Thomson Ridge into the Rockall Trough ([@oceandie](https://github.com/oceandie) particularly interested in overflows and cascading)
 - Water masses (e.g. issue with Mediterranean water in O'Dea et al. 2017) 
+- Time evolution of along slope and cross shelf transport on upper slope below the shelfbreak (500m?)
+- Vertical structure of transports along/cross depth contour
 - ...
 
 ### Skill Assessment:
