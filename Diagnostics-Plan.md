@@ -8,7 +8,7 @@ with @jdha, @anwiseNOCL, Jeff and Diego (other diagnostic ideas, e.g. process st
 * Basin average T/S profiles after 90 day run?
 
 **Model testing with re-analysis forcing**
-(Compare the following of the different setups)
+(Compare the following for the different setups)
 * Cross-shelf transport
 * Ekman drain
 * Slope Current variability
