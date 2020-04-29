@@ -1,5 +1,5 @@
-Diagnostic plan following Wed 29th March meeting
-with @jdha, @anwiseNOCL, Jeff and Diego
+Essential elements of the diagnostic plan following Wed 29th March meeting
+with @jdha, @anwiseNOCL, Jeff and Diego (other diagnostic ideas, e.g. process studies, can be added for science output)
 
 **Pressure gradient testing with zero forcing (90 day run)**
 * Comparison of max and min velocities with the time averaged velocities. This gives a measure of the spread in the velocities, i.e large relative spread indicates large oscillation in the velocity field relative to the averaged flow.
