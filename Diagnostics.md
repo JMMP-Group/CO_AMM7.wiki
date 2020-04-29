@@ -5,6 +5,7 @@ Initial thoughts on the type of diagnostics we want to carry out on the AMM7_zgr
 - Velocity errors relative to mean flow (make use of MIN and MAX in the XML output control files)
 - Time evolution of basin averaged kinetic energy
 - Time evolution of kinetic energy averaged over different depth ranges
+- https://link.springer.com/article/10.1007/s10236-018-1189-x
 - ...
 
 ### Re-analysis
