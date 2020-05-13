@@ -21,3 +21,18 @@ Four test cases:
 - Winter off shelf
 
 ## Re-analysis
+
+
+## Slope-current / Ekman Drain 
+(proposed by [@oceandie](https://github.com/oceandie))
+
+- Experiment with winter-time clamped T/S (i.e. no tracer advection/diffusion). No SBCs.
+
+Some first thoughts from [@jdha](https://github.com/jdha):
+
+Question: how to treat LBCs? Could use Flather barotropic LBCs (set to zero - but should allow radiation), ZeroGrad baroclinic LBCs, T/S clamped (specified == initicd). What I'm not clear on is the barotropic boundary condition - if we set it (along with SSH) then we could drive a flow - if we don't then we could possibly drive an unrealistic flow around the boundary.
+
+Extending the experiment:
+- Add in mean wind forcing to quantify the change in overturning on the shelf 
+- Extending this further with a summer time experiment (with and without wind) to look at the impact of stratification on the slope current and hence cross shelf break exchange
+- Also look under different large scale regime shifts (e.g. the north-south density gradient changed quite a lot  between NAO +/- early to late 90s)
