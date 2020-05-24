@@ -36,3 +36,5 @@ Extending the experiment:
 - Add in mean wind forcing to quantify the change in overturning on the shelf 
 - Extending this further with a summer time experiment (with and without wind) to look at the impact of stratification on the slope current and hence cross shelf break exchange
 - Also look under different large scale regime shifts (e.g. the north-south density gradient changed quite a lot  between NAO +/- early to late 90s)
+
+https://journals.ametsoc.org/doi/pdf/10.1175/JPO-D-19-0134.1
