@@ -2,11 +2,14 @@
 Introduce domain_cfg
 
 Current tests have used the following domain_cfg files:
+
 domain_cfg_sf_L51_r24, domain_cfg_sf_L51_r10, domain_cfg_sz_L51_r10_s26,
  domain_cfg_sh_L51_r10, domain_cfg_MEs_L51_r10-04, domain_cfg_MEs_L51_r10-04_rho,
  domain_cfg_MEs_L51_r10-07, domain_cfg_MEs_L51_r10-07_rho, domain_cfg_MEs_L75_r10-04
  domain_cfg_MEs_L75_r10-04_rho, domain_cfg_MEs_L75_r10-07, domain_cfg_MEs_L75_r10-07_rho
+
 This will be reduced to (provisionally)
+
 domain_cfg_sf_L51_r24, domain_cfg_sf_L51_r10, domain_cfg_sz_L51_r10_s26,
  domain_cfg_sh_L51_r10, domain_cfg_MEs_L51_r10-07, domain_cfg_MEs_L51_r10-07_rho,
  domain_cfg_MEs_L75_r10-07
