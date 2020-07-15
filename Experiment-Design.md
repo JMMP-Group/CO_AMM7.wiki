@@ -56,14 +56,14 @@ Run sf_L51_r24 with the four density profiles to determine whether the HPG error
 
 Our focus in terms on the next generation AMM15 should be on the 51 level configurations. Guided by step 0, run a 30 day ensemble using the following experiments:
 
-- [] sf_L51_r24
-- [] sf_L51_r10
-- [] zps_L51_rXX 
-- [] sh_L51_r10     
-- [] sz_L51_r10_s21
-- [] sz_L51_r10_s26
-- [] MEs_L51_r10-07
-- [] MEs_L51_r10-07_rho
+- [ ] sf_L51_r24
+- [ ] sf_L51_r10
+- [ ] zps_L51_rXX 
+- [ ] sh_L51_r10     
+- [ ] sz_L51_r10_s21
+- [ ] sz_L51_r10_s26
+- [ ] MEs_L51_r10-07
+- [ ] MEs_L51_r10-07_rho
 
 Outputs:
 
@@ -75,8 +75,8 @@ Outputs:
 
 Repeat Step 1 with the prj linear extrapolation method just for:
 
-- [] sz_L51_r10_s21
-- [] MEs_L51_r10-07
+- [ ] sz_L51_r10_s21
+- [ ] MEs_L51_r10-07
 
 as these two configurations have sigma levels spread between 1 and jpkm1. 
 
