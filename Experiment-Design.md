@@ -90,7 +90,10 @@ Repeat Step 1 with two 75 level examples:
 
 Repeat Step 1 with the prj linear extrapolation method just for:
 
-- [ ] James to add code to MY_SRC
+- [x] James to add code to `MY_SRC`
+
+New `dynhpg.F90.lin` code added to `MY_SRC`, constrained cubic spline method at mbkt moved to `dynhpg.F90.cub` and a default symlink added `dynhpg.F90` -> `dynhpg.F90.cub`
+
 - [ ] sz_L51_r10_s21
 - [ ] MEs_L51_r10-07
 
