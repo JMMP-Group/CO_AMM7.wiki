@@ -56,14 +56,14 @@ Run sf_L51_r24 with the four density profiles to determine whether the HPG error
 
 Our focus in terms on the next generation AMM15 should be on the 51 level configurations. Guided by step 0, run a 30 day ensemble using the following experiments:
 
-- [ ] sf_L51_r24
-- [ ] sf_L51_r10
-- [ ] zps_L51_rXX 
-- [ ] sh_L51_r10     
-- [ ] sz_L51_r10_s21
-- [ ] sz_L51_r10_s26
-- [ ] MEs_L51_r10-07
-- [ ] MEs_L51_r10-07_rho
+- [x] sf_L51_r24
+- [x] sf_L51_r10
+- [x] zps_L51_rXX 
+- [x] sh_L51_r10     
+- [x] sz_L51_r10_s21
+- [x] sz_L51_r10_s26
+- [x] MEs_L51_r10-07
+- [x] MEs_L51_r10-07_rho
 
 Outputs:
 
@@ -71,10 +71,26 @@ Outputs:
 - Map of the ratio of (u^2+v^2)^0.5 to background flow
 - Map of the normalised depth at which the maximum HPG error occurs (optional)
 
-### Step 2
+### Step 2a
+
+Extend outputs from Step 1 to include:
+
+- [ ] sf_L51_r24 summer off-shelf profile u_max/U_clim at t0, t1, t15 and t30
+
+are the spatial patterns consistent - if so can we we use t0 output as guidance?
+ 
+- [ ] on shelf KE time series (does these equilibrate within 30 days)
+
+### Step 2b
+
+Repeat Step 1 with two 75 level examples:
+
+- [ ] sz_L75_r10_s39 
+- [ ] MEs_L75_r10-07
 
 Repeat Step 1 with the prj linear extrapolation method just for:
 
+- [ ] James to add code to MY_SRC
 - [ ] sz_L51_r10_s21
 - [ ] MEs_L51_r10-07
 
