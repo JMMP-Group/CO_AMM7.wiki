@@ -98,6 +98,15 @@ New `dynhpg.F90.lin` code added to `MY_SRC`, constrained cubic spline method at 
 - [ ] MEs_L51_r10-07
 
 as these two configurations have sigma levels spread between 1 and jpkm1. 
+### Step 2c
+
+Check the sensitivity of the domain_cfgs to tidal forcing
+
+Thoughts: M2, 10 days, harmonic analysis or pull out a few key SSH time series e.g. Bristol Channel
+
+as a very quick test perhaps go with sf_L51_r24, sf_L51_r10 (so we have an idea of the impact of rmax)
+
+then in addition: sz_L51_r10_s26 (being quite ZPS-like) and MEs_L51_r10-07
 
 ### Step 3
 
