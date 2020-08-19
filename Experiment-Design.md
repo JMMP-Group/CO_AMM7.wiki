@@ -146,16 +146,16 @@ https://journals.ametsoc.org/doi/pdf/10.1175/JPO-D-19-0134.1
 
 1. ### NEMO4 SF12-r0.24 develops spurious currents of ~ 1 m/s :
 
-   - Siddorn and Furner 2012 (NEMO3.4 ? tbc) reported maximum spurious currents of ~ 0.003 – 0.005 m/s (they used S=35 and tanh T profile)
+   - [Siddorn and Furner 2012](https://www.sciencedirect.com/science/article/pii/S1463500313000279) (using NEMO3.4 ? tbc) reported maximum spurious currents of ~ 0.003 – 0.005 m/s (they used S=35 and tanh T profile)
 
 2. ### NEMO4 Error of SF12-r0.1 > Error of SH94-r0.1:
 
-   - Siddorn and Furner 2012 (NEMO3.4 ? tbc) reported exactly the contrary
+   - [Siddorn and Furner 2012](https://www.sciencedirect.com/science/article/pii/S1463500313000279) (using NEMO3.4 ? tbc) reported exactly the contrary
 
 3. ### NEMO4 zp_L51_rXX develops spurious currents of ~ 0.01 m/s 
 
-   - Pacanowsky and Gnanadesikan 1998 (MOM) reported maximum spurious currents of ~ 0.005 m/s (they used linear T/S profile)
-   - Bruciaferri et al. 2018 (NEMO3.6_stable) reported maximum spurious currents of < 0.001 m/s (they used realistic T/S profile from the Black Sea – high T gradient ~ 50-70m)
+   - [Pacanowsky and Gnanadesikan 1998](https://journals.ametsoc.org/mwr/article/126/12/3248/104635/Transient-Response-in-a-Z-Level-Ocean-Model-That) (using MOM) reported maximum spurious currents of ~ 0.005 m/s (they used linear T/S profile)
+   - [Bruciaferri et al. 2018](https://link.springer.com/article/10.1007/s10236-018-1189-x) (NEMO3.6_stable) reported maximum spurious currents of < 0.001 m/s (they used realistic T/S profile from the Black Sea – high T gradient ~ 50-70m)
 
 4. ### NEMO4 Error of zp_L51_rxx > Error of sz_L75_r10: 
 
@@ -166,5 +166,6 @@ https://journals.ametsoc.org/doi/pdf/10.1175/JPO-D-19-0134.1
 6. ### SF12-r0.08 in the Persian Gulf (NEMO3.6_stable) gives spurious currents of ~ 0.03 m/s
 
 ### QUESTION:
-    Is there something going on with NEMO4? Maybe it would be worthy to do a HPGE experiment with NEMO3.6_stable and SF12-r0.24 to confirm that NEMO4 has not any problem.
+   - Is there something going on with NEMO4? 
+   - Maybe it would be worthy to do a HPGE experiment with NEMO3.6_stable and SF12-r0.24 to confirm that NEMO4 has not any problem.
  
