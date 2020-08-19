@@ -141,3 +141,30 @@ Extending the experiment:
 - Also look under different large scale regime shifts (e.g. the north-south density gradient changed quite a lot  between NAO +/- early to late 90s)
 
 https://journals.ametsoc.org/doi/pdf/10.1175/JPO-D-19-0134.1
+
+## Concerns regarding results of HPGE experiments (from [@oceandie](https://github.com/oceandie))
+
+1. ### NEMO4 SF12-r0.24 develops spurious currents of ~ 1 m/s :
+
+   - Siddorn and Furner 2012 (NEMO3.4 ? tbc) reported maximum spurious currents of ~ 0.003 – 0.005 m/s (they used S=35 and tanh T profile)
+
+2. ### NEMO4 Error of SF12-r0.1 > Error of SH94-r0.1:
+
+   - Siddorn and Furner 2012 (NEMO3.4 ? tbc) reported exactly the contrary
+
+3. ### NEMO4 zp_L51_rXX develops spurious currents of ~ 0.01 m/s 
+
+   - Pacanowsky and Gnanadesikan 1998 (MOM) reported maximum spurious currents of ~ 0.005 m/s (they used linear T/S profile)
+   - Bruciaferri et al. 2018 (NEMO3.6_stable) reported maximum spurious currents of < 0.001 m/s (they used realistic T/S profile from the Black Sea – high T gradient ~ 50-70m)
+
+4. ### NEMO4 Error of zp_L51_rxx > Error of sz_L75_r10: 
+
+   - isn’t it strange?
+
+5. ### SH94-r0.1 in the Persian Gulf (NEMO3.6_stable) gives spurious currents of ~ 0.05 m/s 
+
+6. ### SF12-r0.08 in the Persian Gulf (NEMO3.6_stable) gives spurious currents of ~ 0.03 m/s
+
+### QUESTION:
+    Is there something going on with NEMO4? Maybe it would be worthy to do a HPGE experiment with NEMO3.6_stable and SF12-r0.24 to confirm that NEMO4 has not any problem.
+ 
