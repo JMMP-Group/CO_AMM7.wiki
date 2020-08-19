@@ -161,9 +161,9 @@ https://journals.ametsoc.org/doi/pdf/10.1175/JPO-D-19-0134.1
 
    - isn’t it strange?
 
-5. ### SH94-r0.1 in the Persian Gulf (NEMO3.6_stable) gives spurious currents of ~ 0.05 m/s 
-
-6. ### SF12-r0.08 in the Persian Gulf (NEMO3.6_stable) gives spurious currents of ~ 0.03 m/s
+5. ### HPGE experiments in the Persian gulf using NEMO3.6_stable:
+   - SH94-r0.1 gives spurious currents of ~ 0.05 m/s 
+   - SF12-r0.08 gives spurious currents of ~ 0.03 m/s
 
 ### QUESTION:
    - Is there something going on with NEMO4? 
