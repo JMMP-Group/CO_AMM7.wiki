@@ -110,7 +110,7 @@ then in addition: sz_L51_r10_s26 (being quite ZPS-like) and MEs_L51_r10-07
 
 ### Step 2d
 
-Placeholder for Diego to explain concerns re: magnitude of errors
+HPGE experiment with NEMO3.6_stable and SF12-r0.24 to confirm that there are no issues with NEMO4. See note below: "Concerns regarding results of HPGE experiments (from [@oceandie](https://github.com/oceandie))"
 
 ### Step 3
 
