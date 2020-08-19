@@ -108,6 +108,10 @@ as a very quick test perhaps go with sf_L51_r24, sf_L51_r10 (so we have an idea 
 
 then in addition: sz_L51_r10_s26 (being quite ZPS-like) and MEs_L51_r10-07
 
+### Step 2d
+
+Placeholder for Diego to explain concerns re: magnitude of errors
+
 ### Step 3
 
 Ensemble run with a generic re-analysis input data set that is interpolated on to each configuration (listed in Step 1) at run time.
