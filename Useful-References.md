@@ -26,3 +26,6 @@
 
 [A multi-envelope vertical coordinate system for numerical ocean modelling. Diego Bruciaferri, Georgy I. Shapiro & Fred Wobus 
 Ocean Dynamics volume 68, pages1239–1258(2018)](https://link.springer.com/article/10.1007/s10236-018-1189-x)
+
+[A new vertical coordinate system for a 3D unstructured-grid model. Zhang et al, 2015. Ocean Modelling
+Volume 85, January 2015, Pages 16-31](http://dx.doi.org/10.1016/j.ocemod.2014.10.003)
