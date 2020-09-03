@@ -10,7 +10,7 @@ Tidal constituents are
 
 M2, S2, K1, O1
 
-The runs start on December 10th and run up to the end of the following March. The tidal analysis does not start until January to illiminate any
+The runs start on December 10th and run up to the end of the following March. The tidal analysis does not start until January to eliminate any
 spin up issues.
 
 A separate experiment has shown that an experiment started in March from rest quickly converges upon the fully spun up system in a matter of 3 days,
