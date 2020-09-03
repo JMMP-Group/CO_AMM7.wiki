@@ -17,5 +17,9 @@ A separate experiment has shown that an experiment started in March from rest qu
 so the 21 days used as spin up is certainly more than enough.
 
 
+## L51-sf12_0.24  Vs sz_L51_r10_s21
 
+Here we compare the default coordinates as used in AMM7 operational model with the 51 sz r10 candidate.
+
+ 
 
