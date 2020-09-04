@@ -109,3 +109,13 @@ and the intercomparison of the model fields of Amplitude are given here:
 
 The amplitude of M2 is increased in the higher resolution run.
 
+## Further sensitivities
+
+Further sensitivies to model parameters for the sZ 51 configuration have been in investigated including
+ * Changing CD : from, 0.005 to 0.001, with little effect:
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_CD_0.025_V_SZ_CD_0.001_PLOTS/2014_AMM7_M2.png)
+ * Changing Free slip to partial Slip, which as expected  reduces the amplitude thus further degrading the M2 solution 
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_FREE_SLIP_V_SZ_PARTIAL_SLIP_PLOTS/2014_AMM7_M2.png)
+ * Changing the bottom friction from Log layer to Non linear, which degrades the M2 Amplitude:
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_LOG_V_SZ_NL_PLOTS/2014_AMM7_M2.png)
+
