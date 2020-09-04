@@ -118,4 +118,4 @@ Further sensitivies to model parameters for the sZ 51 configuration have been in
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_FREE_SLIP_V_SZ_PARTIAL_SLIP_PLOTS/2014_AMM7_M2.png)
  * Changing the bottom friction from Log layer to Non linear, which degrades the M2 Amplitude:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_LOG_V_SZ_NL_PLOTS/2014_AMM7_M2.png)
-
+ * Changing Cd max to 0.05 (from 0.1)  : no effect, likely to only have an effect in large amplitude areas anyway if we further reduc
