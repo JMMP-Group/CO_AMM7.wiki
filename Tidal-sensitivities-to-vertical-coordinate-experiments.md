@@ -90,3 +90,20 @@ AS can bee seen there is a significant diminishment of the M2 amplitude, even mo
 
 It is suspected that the thickness of the bottom levels in the Z like coordinates may be playing a role in the degradation of the M2 amplitude.
 
+
+## Increase resolution for sZ case : sz_L51_r10_s21  Vs sz_L75_r10_s39
+
+
+In this case we compare 2 sZ configurations with different grid resolution.
+
+The Spatial Comparison for M2 against Observations is given as:
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_51_V_SZ_75_PLOTS/2014_AMM7_M2.png)
+
+The amplitude in general is improved in the higher resolution case, though interealting the phase is a bit worse.
+
+The statistics are can be compared:
+http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_51_V_SZ_75_PLOTS/FLAT_STATS_2014_AMM7_M2.svg
+
+and the intercomparison of the model fields of Amplitude are given here:
+
+
