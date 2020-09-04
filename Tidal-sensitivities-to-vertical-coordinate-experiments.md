@@ -102,7 +102,7 @@ The Spatial Comparison for M2 against Observations is given as:
 The amplitude in general is improved in the higher resolution case, though interealting the phase is a bit worse.
 
 The statistics are can be compared:
-1[](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_51_V_SZ_75_PLOTS/FLAT_STATS_2014_AMM7_M2.svg)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_51_V_SZ_75_PLOTS/FLAT_STATS_2014_AMM7_M2.svg)
 
 and the intercomparison of the model fields of Amplitude are given here:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/RESCALE_M2_S2_O1_K1_AMP_sz_L51_r10_s21_M_sz_L75_r10_s39.png)
