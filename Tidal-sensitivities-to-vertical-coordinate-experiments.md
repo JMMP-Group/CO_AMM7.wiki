@@ -39,3 +39,13 @@ again showing the clear low amplitude bias in the sZ_L51_r10_s21 case.
 
 Looking at the difference in the model fields of amplitude, clearly the M2 and S2 amplitudes are  significantly reduced when changing from SF12 51 to sZ51 as may bee see in the following figure:
 ![Field Amplitude differences SF12 Vs sZ51](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_S2_O1_K1_AMP_SF12_M_SZ51.png)
+
+
+
+## L51-sf12_0.24  Vs MEs_L51_r10-04
+
+As in the above case we comapare the reference run of L51 SF12 RMAX 0.24 with the Multi Envelope approach in this case L51 R10 04
+
+
+Below is the comparison of each against observations across in the AMM7 domain. 
+![M2 Spatial SF12 V ME R10 04](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_ME_PLOTS/2014_AMM7_M2.svg)
