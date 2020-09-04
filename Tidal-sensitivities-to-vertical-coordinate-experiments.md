@@ -49,3 +49,11 @@ As in the above case we comapare the reference run of L51 SF12 RMAX 0.24 with th
 
 Below is the comparison of each against observations across in the AMM7 domain. 
 ![M2 Spatial SF12 V ME R10 04](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_ME_PLOTS/2014_AMM7_M2.png)
+
+Here the comparison against observations is pretty similar. There is more red points in the upper left plot, indicating that the absolute error
+int he Mes case is less than the reference SF12 run.
+
+
+The stats are shown here:
+![Statistics SF12 Vs MES](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_ME_PLOTS/FLAT_STATS_2014_AMM7_M2.png)
+The RMSE error for both Amplitude and phase are slightly better than the reference configuration.
