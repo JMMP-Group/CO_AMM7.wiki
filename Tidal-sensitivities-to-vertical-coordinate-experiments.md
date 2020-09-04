@@ -66,3 +66,16 @@ We reduce the range of the colourscale bewlow to focus on differences between th
 There are some clear differences in Parts of the shelf such as the Irish Sea and English Channel but the deep sea remains largely the same.
 
 ![RESCALE SF12 V MES Amplitude](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/RESCALE_M2_S2_O1_K1_AMP_SF12_M_MEs_L51_r10-04.png)
+
+## L51-sf12_0.24  Vs zp_L75_rXX
+
+Here we compare the reference configuration against a pure z partial steps  configuration which is useful with reference to the sZ comparisons above.
+
+The below is the spatial comparison against Observations for M2
+
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_SZ_75LEV_PLOTS/2014_AMM7_M2.png)
+
+this is quite simlar to the pattern of difference with the sZ configuration.
+
+Here are the stats for M2:
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_SZ_75LEV_PLOTS/FLAT_STATS_2014_AMM7_M2.svg)
