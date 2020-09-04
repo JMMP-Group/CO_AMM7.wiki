@@ -48,4 +48,4 @@ As in the above case we comapare the reference run of L51 SF12 RMAX 0.24 with th
 
 
 Below is the comparison of each against observations across in the AMM7 domain. 
-![M2 Spatial SF12 V ME R10 04](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_ME_PLOTS/2014_AMM7_M2.svg)
+![M2 Spatial SF12 V ME R10 04](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_ME_PLOTS/2014_AMM7_M2.png)
