@@ -34,3 +34,7 @@ there it is not worth dwelling on the phase at present.
 The following scatter plot looks at the comparison of the two runs and plots the mean error of each as a line plot
 again showing the clear low amplitude bias in the sZ_L51_r10_s21 case.
 ![Stats SF12 V SZ 51](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_SZ_PLOTS/FLAT_STATS_2014_AMM7_M2.png)
+
+
+Looking at the difference in the model fields of amplitude, clearly the M2 and S2 amplitudes are  significantly reduced when changing from SF12 51 to sZ51 as may bee see in the following figure:
+![Field Amplitude differences SF12 Vs sZ51](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_S2_O1_K1_AMP_SF12_M_SZ51.png)
