@@ -83,3 +83,8 @@ Here are the stats for M2:
 Which again shows a significant decrease in the mean M2 Amplitude.
 
 Below is a comparison of the fields of amplitude diffed again against the reference SF12 configuration.
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_S2_O1_K1_AMP_SF12_M_zp_L75_rXX.png)
+AS can bee seen there is a significant diminishment of the M2 amplitude, even more so than the sZ case highlighted first.
+
+It is suspected that the thickness of the bottom levels in the Z like coordinates may be playing a role in the degradation of the M2 amplitude.
+
