@@ -20,7 +20,7 @@ so the 21 days used as spin up is certainly more than enough.
 ## L51-sf12_0.24  Vs sz_L51_r10_s21
 
 Here we compare the default coordinates as used in AMM7 operational model with the 51 sz r10 candidate.
-![Spatial Comparison of M2 Amplitude and Phase L51 SF12 0.24 Vs SZ L51 R10 S21](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SZ_LOG_V_SZ_NL_PLOTS/2014_AMM7_M2.png)
+![Spatial Comparison of M2 Amplitude and Phase L51 SF12 0.24 Vs SZ L51 R10 S21](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_SZ_PLOTS/2014_AMM7_M2.png)
  
 Top left is the **_absolute error_** from Observations of **L51-SF12_0.24** _Amplitude_ - Absolute error of **sZ_L51_r10_s21**.
 Thus blue infers the amplitude is worse than the reference vertical coordinates.
