@@ -79,3 +79,7 @@ this is quite simlar to the pattern of difference with the sZ configuration.
 
 Here are the stats for M2:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_SZ_75LEV_PLOTS/FLAT_STATS_2014_AMM7_M2.svg)
+
+Which again shows a significant decrease in the mean M2 Amplitude.
+
+Below is a comparison of the fields of amplitude diffed again against the reference SF12 configuration.
