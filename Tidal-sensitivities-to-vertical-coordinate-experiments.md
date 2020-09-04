@@ -57,3 +57,7 @@ int he Mes case is less than the reference SF12 run.
 The stats are shown here:
 ![Statistics SF12 Vs MES](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_ME_PLOTS/FLAT_STATS_2014_AMM7_M2.png)
 The RMSE error for both Amplitude and phase are slightly better than the reference configuration.
+
+
+Comparing the amplitude fields and retaining the colour-scale used when comparing against sZ51 its clear there is no domain wide decrease or increase of amplitude:
+![SF12 V MES Amplitude](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_S2_O1_K1_AMP_SF12_M_MEs_L51_r10-04.png)
