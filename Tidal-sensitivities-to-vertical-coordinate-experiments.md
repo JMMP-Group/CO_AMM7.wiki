@@ -1,6 +1,8 @@
 # Assessment of primary tidal constituents against obs in AMM7 with reference to SF12 51 Level RMAX=0.24 as the current benchmark
 
 
+[Click Here for the full set of plots for all constituents and vertical coordinates](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/)
+
 Here we run a quick set of experiments with a subset of the candidate vertical coordinates in AMM7
 
 
