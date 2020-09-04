@@ -28,6 +28,9 @@ Thus blue infers the amplitude is worse than the reference vertical coordinates.
 The top centre is the actual amplitude errors for L51-SF12_0.24 and the top right is the same for sZ_L51_r10_s21.
 Its clear that the amplitude in the sZ_L51_r10_s21 run is too small in general compared to the observations. 
 
-The bottom row of panels compares the phase. However, as the amplitude is clearly  much to week in the sZ_L51_r10_s21
+The bottom row of panels compares the phase. However, as the amplitude is clearly  much too week in the sZ_L51_r10_s21
 there it is not worth dwelling on the phase at present.
 
+The following scatter plot looks at the comparison of the two runs and plots the mean error of each as a line plot
+again showing the clear low amplitude bias in the sZ_L51_r10_s21 case.
+![Stats SF12 V SZ 51](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_V_SZ_PLOTS/FLAT_STATS_2014_AMM7_M2.png)
