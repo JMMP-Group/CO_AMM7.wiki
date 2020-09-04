@@ -15,6 +15,7 @@ spin up issues.
 
 A separate experiment has shown that an experiment started in March from rest quickly converges upon the fully spun up system in a matter of 3 days,
 so the 21 days used as spin up is certainly more than enough.
+![Convergence of barotropic tides from cold started run to fully spun up run](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/Compare_Spin_up_Tides_M2_S2_K1_O1_AMM7.svg)
 
 
 ## L51-sf12_0.24  Vs sz_L51_r10_s21
