@@ -98,6 +98,39 @@ Fig.4 Hourly timeseries of maximum (top) and mean (bottom) spurious current spee
 
 In the case of AMM7-CO5 using NEMO3.4 and sf12 vertical levels, maximum spurious currents after 180 hours are around of 1-2 m/s (see Fig 5).
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO5.0_SF12_sf_CO5_Umax.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO5.0_SF12_sf_CO5_Umax.png" width="600" height="600" />
 
 Fig.5 Timeseries of maximum spurious current speeds after 180 h with the AMM7-CO5 model.
+
+### 2.5 Conclusion
+
++ We are not able to reproduce the results of Siddorn & Furner 2012;
++ HPGE obtained with different versions of NEMO code are consistent.
+
+## 3. IC EXPERIMENTS
+
+### 3.1 Aim 
+To assess the impact of the initial condition chosen by JMMP workgroup for the HPGE test in comparison with the one used by Siddorn & Furner 2012.
+
+### 3.2 Experiments table
+
+| EXP NAME  | INIT. COND. | VERT. COORD. |
+|-----------|-------------|--------------|
+| SF12_sf12 | Siddorn&Furner 2012  | sf12 | 
+|           | eq. pag 10 (SF12)    |      | 
+| SF12_zps  | Siddorn&Furner 2012  | zps  | 
+|           | eq. pag 10 (SF12)    |      |
+| JMMP_sf12 | JMMP off-shelf summer| sf12 | 
+|           | prof. (nn_tsd_zone=2)|      |
+| JMMP_zps  | JMMP off-shelf summer| zps  | 
+|           | prof. (nn_tsd_zone=2)|      |
+
+### 3.3 NEMO setting
+
+Exactly the same as in section 2.3.
+
+### 3.4 Initial conditions
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/T_1D_sf_profiles.png" width="400" height="500" />
+
+Fig.6 Siddorn & Furner 2012 (SF12, in blue) and JMMP summer off-shelf (JMMP, in red) temperature vertical profiles used to initialise the HPGE tests. 
