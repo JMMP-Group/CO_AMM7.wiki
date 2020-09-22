@@ -98,7 +98,7 @@ Fig.4 Hourly timeseries of maximum (top) and mean (bottom) spurious current spee
 
 In the case of AMM7-CO5 using NEMO3.4 and sf12 vertical levels, maximum spurious currents after 180 hours are around of 1-2 m/s (see Fig 5).
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO5.0_SF12_sf_CO5_Umax.png" width="600" height="600" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO5.0_SF12_sf_CO5_Umax.png" width="600" height="400" />
 
 Fig.5 Timeseries of maximum spurious current speeds after 180 h with the AMM7-CO5 model.
 
