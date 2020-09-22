@@ -149,7 +149,8 @@ To note that:
 
 Fig.7 Hourly timeseries of maximum (left) and mean (right) spurious currents after 180 h of AMM7-CO6.2 with sf12 levels initialised with the SF12 (in blue) or the JMMP (in red) initial conditions. 
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umax.png" width="400" height="500" />
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umax.png" width="400" height="500" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umax.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umax.png" width="400" height="200" />
 
 Fig.8 The same as Fig.7 but for zps levels.
+
