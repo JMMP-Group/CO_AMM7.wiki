@@ -68,8 +68,8 @@ Differences with the setting of paper:
 In Siddorn&Furner 2012 mean and maximum currents after 180 hours are of the order of 2x10-5 and 2x10-3 m/s respectively (see Fig. 8 of the paper).
 In our experiment, maximum currents after 180 hours are of the order of 2 m/s (Fig. 1) and 1x10-3  (Fig.2) respectively. A zoom in the first 50 hours of the timeseries reveals that also in our experiments maximum and mean currents are characterised by oscillations as in Siddorn&Furner 2012 (or other studies, e.g. Bruciaferri et al. 2018). However, after ~20 hours in our experiments the model seems to develop some important dynamics which drives the maximum currents to grow up to 1-2 m/s.
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umax.png" width="500" height="300" />
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umax_2days.png" width="500" height="300" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umax.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umax_2days.png" width="400" height="200" />
 
 Fig.1 Hourly timeseries of maximum currents of the domain after 180 h (left) and 50 h (right) of AMM7-CO6.2 with sf12 model levels. Analysis does not consider the part of the domain southern 44 degN 
 
