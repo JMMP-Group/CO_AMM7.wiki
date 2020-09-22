@@ -133,4 +133,23 @@ Exactly the same as in section 2.3.
 
 <img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/T_1D_sf_profiles.png" width="400" height="500" />
 
-Fig.6 Siddorn & Furner 2012 (SF12, in blue) and JMMP summer off-shelf (JMMP, in red) temperature vertical profiles used to initialise the HPGE tests. 
+Fig.6 Siddorn & Furner 2012 (SF12, in blue) and JMMP summer off-shelf (JMMP, in red) temperature vertical profiles used to initialise the HPGE tests.
+
+### 3.5 Results & Conclusions
+ 
+As we were expecting, HPGE with the JMMP IC are higher, both in terms of maximum and basin averaged spurious currents (see Fig. 7 and 8). This is due to the fact that the more realistic JMMP T&S IC presents stronger vertical gradients than the analytical SF12 IC. 
+
+To note that: 
+
++ When using  s-levels max spurious currents with the SF12 IC are larger the ones obtained initialising the model with the JMMP IC (see Fig. 7).
++ In the case of zps levels, maximum currents are around 5 mm/s (see Fig. 8), below 1 cm/s in agreement with previous literature.
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_sf_timeseries_Umax.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_sf_timeseries_Umean.png" width="400" height="200" />
+
+Fig.7 Hourly timeseries of maximum (left) and mean (right) spurious currents after 180 h of AMM7-CO6.2 with sf12 levels initialised with the SF12 (in blue) or the JMMP (in red) initial conditions. 
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umax.png" width="400" height="500" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umax.png" width="400" height="500" />
+
+Fig.8 The same as Fig.7 but for zps levels.
