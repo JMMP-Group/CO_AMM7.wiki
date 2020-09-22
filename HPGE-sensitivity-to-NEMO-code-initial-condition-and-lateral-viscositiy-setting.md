@@ -184,5 +184,14 @@ JMMP off-shelf summer T&S vertical profiles
 <img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/DYN_sf_timeseries_Umax.png" width="400" height="200" />
 <img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/DYN_sf_timeseries_Umean.png" width="400" height="200" />
 
-Fig.9 Hourly timeseries of maximum (top) and mean (bottom) spurious currents after 180 h of AMM7-CO6.2 with sf12 levels using different settings for the lateral viscosity. 
+Fig.9 Hourly timeseries of maximum (left) and mean (right) spurious currents after 180 h of AMM7-CO6.2 with sf12 levels using different settings for the lateral viscosity. 
 
+### 4.6 Comparison NEMO4 - NEMO3.6
+
+We compare the maximum currents obtained in the JMMP_sf12_BLP_smag experiments with the ones obtained in a similar experiment using NEMO4.0.1.
+As we can see, with NEMO4.0.1 the average maximum error is ~0.8 m/s while with NEMO3.6 it is ~1.5 m/s.
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/DYN_BLP_smag_sf_timeseries_Umax.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/DYN_BLP_smag_sf_timeseries_Umax_NEMO4.png" width="400" height="200" />
+
+Fig.10 Hourly timeseries of maximum spurious currents after 180 h of the model using NEMO3.6 (left) and the one using NEMO4.0.1 (right). 
