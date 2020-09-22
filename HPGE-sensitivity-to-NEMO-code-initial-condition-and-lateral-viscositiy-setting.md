@@ -164,8 +164,7 @@ To assess the impact of different settings for the lateral viscosity on the HPGE
 |---------------------|------------|--------------|-----------|-------------|------------|-------------|---------------------------------|
 | JMMP_sf12_CO5       | 30.        | -1e10 | geopot.   | model levels| -           |  -          | Setting of Siddorn & Furner 2012 and O'Dea et al. 2017| 
 | JMMP_sf12_CO5_smag  | 10.        | -1e3  | geopot.   | model levels| Max visc=30.| Max visc=-1.e10 | |
-|           | eq. pag 10 (SF12)    |      |
-| JMMP_sf12 | JMMP off-shelf summer| sf12 | 
-|           | prof. (nn_tsd_zone=2)|      |
-| JMMP_zps  | JMMP off-shelf summer| zps  | 
-|           | prof. (nn_tsd_zone=2)|      |
+| JMMP_sf12_LPL       | 30.        | -     | geopot.   | -           | -           | -               | Blows up @ day 9 |
+| JMMP_sf12_BLP       | -          | -1e10 | -         | model levels| -           | -               | |
+| JMMP_sf12_LPL_smag  | 10.        | -     | geopot.   | -           | Max visc=30.| -               | Blows up @ day 8 |
+| JMMP_sf12_BLP_smag  | -          | -1e3  | -         | model levels| -           | Max visc=-1.e10 | |
