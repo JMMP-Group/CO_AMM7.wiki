@@ -73,15 +73,15 @@ In our experiment, maximum currents after 180 hours are of the order of 2 m/s (F
 
 Fig.1 Hourly timeseries of maximum currents of the domain after 180 h (left) and 50 h (right) of AMM7-CO6.2 with sf12 model levels. Analysis does not consider the part of the domain southern 44 degN 
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umean.png" width="500" height="300" />
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umean_2days.png" width="500" height="300" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umean.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umean_2days.png" width="400" height="200" />
 
 Fig.2 Hourly timeseries of mean currents of the domain after 180 h (left) and 50 h (right) of AMM7-CO6.2 with sf12 model levels. Analysis does not consider the part of the domain southern 44 degN
 
 Siddorn & Furner 2012 shows a map of depth averaged spurious currents after 1h (fig. 9 left of their paper) which agrees in values with the one produced after 1h of our run (Fig. 3a). On the other hand, their plot of column maximum current speeds (fig. 10 left of their paper) shows currents of the order of 10-4 m/s while in our experiments (see Fig. 3b) we have column maximum currents of the order of 10-2 m/s in the Bay of Biscay. 
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Ubt_1h.png" width="500" height="500" />
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_map_Umax_48hr.png" width="500" height="500" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Ubt_1h.png" width="400" height="400" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_map_Umax_48hr.png" width="400" height="400" />
 
 Fig.3 Maps of depth averaged current speeds after 1 h (left) and column maximum current speeds after 48 h (right) of AMM7-CO6.2 using sf12 levels. Analysis does not consider the part of the domain southern 44 degN
 
@@ -89,8 +89,8 @@ Fig.3 Maps of depth averaged current speeds after 1 h (left) and column maximum 
 
 When using zps levels, maximum spurious currents after 180 hours are of the order of 10-3 m/s and mean currents are of the order of 10-6 m/s, in agreement with previous studies.
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_zp_CO5_Umax.png" width="500" height="300" />
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_zp_CO5_Umean.png" width="500" height="300" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_zp_CO5_Umax.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_zp_CO5_Umean.png" width="400" height="200" />
 
 Fig.4 Hourly timeseries of maximum (top) and mean (bottom) spurious current speeds after 180 h of AMM7-CO6.2 with zps levels.
 
@@ -98,6 +98,6 @@ Fig.4 Hourly timeseries of maximum (top) and mean (bottom) spurious current spee
 
 In the case of AMM7-CO5 using NEMO3.4 and sf12 vertical levels, maximum spurious currents after 180 hours are around of 1-2 m/s (see Fig 5).
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO5.0_SF12_sf_CO5_Umax.png" width="500" height="300" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO5.0_SF12_sf_CO5_Umax.png" width="400" height="200" />
 
 Fig.5 Timeseries of maximum spurious current speeds after 180 h with the AMM7-CO5 model.
