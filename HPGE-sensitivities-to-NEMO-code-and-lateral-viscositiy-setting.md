@@ -17,3 +17,53 @@ b) **IC experiments**: in this set of experiments we test the sensitivity of HPG
 
 c) **DYNsf12 experiments**: in this set of experiments we test the sensitivity of HPG errors in AMM7-CO6.2 to different setups of the lateral viscosity with sf12 levels. 
 
+## 2. SF12 EXPERIMENTS
+
+### 2.1 Aim 
+To reproduce the Siddorn & Furner 2012 HPGE test (section 3.4 of their paper).
+
+### 2.2 Experiments table
+
+| EXP NAME  | INIT. COND. | VERT. COORD. | SHELF CONFIG. | NEMO CODE |
+|-----------|-------------|--------------|---------------|-----------|
+| SF12_sf12_CO6.2 | Siddorn&Furner 2012 | sf12 | CO6.2   | 3.6       |
+|                 | eq. pag 10 (SF12)   |   |  |         |           |
+| SF12_zps_CO6.2  | Siddorn&Furner 2012 | zps  | CO6.2   |  3.6      |
+|                 | eq. pag 10 (SF12)   |      |         |           |
+| SF12_sf12_CO5   | Siddorn&Furner 2012 | sf12 | CO5     |  3.4      |
+|                 | eq. pag 10 (SF12)   |      |         |           |
+
+### 2.3 NEMO setting
+
++ 10 days long run 
++ Hourly 3D output – analysis ignoring the part of the domain south of 44deg N 
++ Constant Laplacian viscosity = 30 m2/s  - along geopotential surfaces 
++ Constant lateral bi-laplacian viscosity = -1.e10 m4/s - along model levels 
++ Constant lateral Laplacian diffusivity = 0.1e-6 m2/s - along geopotential levels 
++ Constant vertical viscosity and diffusivity = 0.1e-6 m2/s 
++ Baroclinic timestep = 300 s  
++ Barotropic timestep = 10 s 
++ Open lateral boundaries keeping constant the values of the initial condition 
++ Initial condition:  
+  - T from analytical eq. at pag 10 of the paper (see figure below) 
+  - S = 35.5 
+  - u, v, ssh = 0 
++ TVD advection scheme for tracers 
++ Energy and enstrophy conserving scheme for momentum advection 
++ Free slip lateral boundary conditions 
++ Jacobian pressure scheme to compute horizontal pressure gradients 
++ Log-layer bottom friction with minimum drag coefficient = 0.001 
+
+Differences with the setting of paper: 
++ In this test model s-levels follow an envelope with rmax=0.24 while in the paper model levels follow the topography --> we should expect lower spurious currents in this experiment 
++ Negligible vertical diffusivity and viscosity (rn_avt0 = 0.1e-6, rn_avm0 = 0.1e-6) while in the paper they use nihil vertical diffusivity and viscosity. We don't expect any difference.  
++ Negligible horizontal diffusivity (rn_aht_0 = 0.1e-6)  while in the paper they use nihil horizontal diffusivity. We don't expect any difference.  
++ In the paper they use a baroclinic timestep of 150 s and a barotropic timestep of 5 s. A test has been done with this setting and there are no differences with the main run using 300 s and 10 s.  
++ In the paper they use a minimum drag coefficient of 0.0025. A test has been conducted using this value for the minimum drag coefficient and there  are no major differences with the main run using 0.001. 
+
+### 2.4 Results
+
+**2.4.1 SF12_sf12_CO6.2** 
+In Siddorn&Furner 2012 mean and maximum currents after 180 hours are of the order of 2x10-5 and 2x10-3 m/s respectively (see Fig. 8 of the paper).
+In our experiment, maximum currents after 180 hours are of the order of 2 m/s (Fig. 1) and 1x10-3  (Fig.2) respectively. A zoom in the first 50 hours of the timeseries reveals that also in our experiments maximum and mean currents are characterised by oscillations as in Siddorn&Furner 2012 (or other studies, e.g. Bruciaferri et al. 2018). However, after ~20 hours in our experiments the model seems to develop some important dynamics which drives the maximum currents to grow up to 1-2 m/s.  
+
