@@ -160,11 +160,10 @@ Fig.8 The same as Fig.7 but for zps levels.
 To assess the impact of different settings for the lateral viscosity on the HPGE.
 
 ### 4.2 Experiments table
-| EXP NAME      | LAPLAC. VISC. | BILAP. VISC  | LAP. DIR. | BILAP. DIR. | LAP. SMAG. | BILAP. SMAG | COMMENTS |
-|---------------|---------------|--------------|-----------|-------------|------------|-------------|---------------------------------|
-| JMMP_sf12_CO5 | 30. [m2/s]    | -1e10 [m4/s] | geopot.   | model levels| -          |  -          | Setting of Siddorn & Furner 2012 and O'Dea et al. 2017| 
-|           | eq. pag 10 (SF12)    |      | 
-| SF12_zps  | Siddorn&Furner 2012  | zps  | 
+| EXP NAME            | LAP. VISC. [m2/s] | BILAP. VISC [m4/s] | LAP. DIR. | BILAP. DIR. | LAP. SMAG. [m2/s] | BILAP. SMAG [m4/s] | COMMENTS |
+|---------------------|------------|--------------|-----------|-------------|------------|-------------|---------------------------------|
+| JMMP_sf12_CO5       | 30.        | -1e10 | geopot.   | model levels| -           |  -          | Setting of Siddorn & Furner 2012 and O'Dea et al. 2017| 
+| JMMP_sf12_CO5_smag  | 10.        | -1e3  | geopot.   | model levels| Max visc=30.| Max visc=-1.e10 | |
 |           | eq. pag 10 (SF12)    |      |
 | JMMP_sf12 | JMMP off-shelf summer| sf12 | 
 |           | prof. (nn_tsd_zone=2)|      |
