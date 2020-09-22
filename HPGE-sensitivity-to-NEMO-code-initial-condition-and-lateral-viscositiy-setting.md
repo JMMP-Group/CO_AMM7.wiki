@@ -150,7 +150,7 @@ To note that:
 Fig.7 Hourly timeseries of maximum (left) and mean (right) spurious currents after 180 h of AMM7-CO6.2 with sf12 levels initialised with the SF12 (in blue) or the JMMP (in red) initial conditions. 
 
 <img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umax.png" width="400" height="200" />
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umax.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/IC_zp_timeseries_Umean.png" width="400" height="200" />
 
 Fig.8 The same as Fig.7 but for zps levels.
 
@@ -168,3 +168,21 @@ To assess the impact of different settings for the lateral viscosity on the HPGE
 | JMMP_sf12_BLP       | -          | -1e10 | -         | model levels| -           | -               | |
 | JMMP_sf12_LPL_smag  | 10.        | -     | geopot.   | -           | Max visc=30.| -               | Blows up @ day 8 |
 | JMMP_sf12_BLP_smag  | -          | -1e3  | -         | model levels| -           | Max visc=-1.e10 | |
+
+### 4.3 NEMO setting
+The same of SF12 experiments a part from the lateral viscosity.  
+
+### 4.4 Initial Condition
+JMMP off-shelf summer T&S vertical profiles 
+
+### 4.5 Results and Conclusions
+
++ Enda reports too high diapycnal mixing in realistic run using only bi-laplacian viscosity. Sensitivity experiments showed that when combined with Laplacian viscosity (acting horizontally) issues are mitigated. 
++ As shown in Fig. 9, using only bi-laplacian (with or without Smagorinsky) viscosity (red and magenta lines) allows to obtain maximum and mean spurious currents slightly larger than those of a run using both laplacian and a bi-laplacian (with or without Smagorinsky) viscosity (black and green lines).
++ Models using only Laplacian viscosity are unstable.
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/DYN_sf_timeseries_Umax.png" width="400" height="200" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/DYN_sf_timeseries_Umean.png" width="400" height="200" />
+
+Fig.9 Hourly timeseries of maximum (top) and mean (bottom) spurious currents after 180 h of AMM7-CO6.2 with sf12 levels using different settings for the lateral viscosity. 
+
