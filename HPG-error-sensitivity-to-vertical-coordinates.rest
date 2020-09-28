@@ -40,3 +40,12 @@ For 9 and 10, the last (wet?) t-level is linearly extrapolated to the (next?) le
 
 Results
 ####
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_all_v2.png
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_MEs.png
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_z.png
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_z.png
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_z.png
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_z.png
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_z.png
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_z.png
