@@ -41,7 +41,7 @@ For 9 and 10, the last (wet?) t-level is linearly extrapolated to the (next?) le
 Results
 ####
 
-Domain maximum velocity
+Figure 1, domain maximum velocity
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_all_v2.png
 
@@ -49,15 +49,19 @@ Domain maximum velocity
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_z.png
 
-The first figure compares the domain maximum velocity time series for all vertical configures. The ME and hybrid z_level time-series are also shown in their own separate figures.
+The first figure compares the domain maximum velocity time series for all vertical configures. The ME and hybrid z_level time-series are also shown in their own separate panels.
 
 * The current vertical coordinate setup produces large erroneous velocities as a result of allowing the levels to becomes steeply inclined to the horizontal. This is clear by comparing sf_L51_r24 with sf_L51_r10.
 * The difference between the erroneous velocities due the stretch options (Song & Haidvogel or Siddorn & Furner) appears to be relatively minor.
 * The reduced steepness of the computational levels at depth in the multi-envelope configuration appears to further reduce the errors. There does not appear to be much change when increasing the number of levels to 75 or when the linear extrapolation is used in the prj computation.
+* The erroneous velocities produced with the hybrid z-level veritcal coordinates are of mm order compared with cm order for the other configurations. After 30 days the max error is less than 10 mm for all except for the experiment where linear extrapolation has been used. The slight differences between the hybrid z-level configurations has only a relatively minor impact on the velocities, i.e. 75 vs 51 levels.
+* The error in the hybrid z-level models tends to grow relatively more rapidly over the first few days compared with the the s-level configurations, but after a few days the rate of increase of the errors in all the s-level models increases compared to the z-level models. 
 
 
+Figure 2, Domain mass averaged KE
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/ke_max_tseries_all_v2.png
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/ke_max_tseries_z_dom_subset_v2.png
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sf_L51_r24.png
