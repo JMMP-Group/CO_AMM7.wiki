@@ -68,6 +68,7 @@ The first figure compares the domain maximum velocity time series for all vertic
 This figure compares the kinetic energy in the basin resulting from the pressure gradient error for the different vertical coordinates. The figure is consistent with figure2; however the fact that KE is growing suggests that the erroneous velocities are spreading and that an equilibrium is not reached. The second panel shows that the hybrid z-level coordinates result in significantly less energetic flow overall.
 
 *Figures 3-, climatologically normalised max vertical velocity map and vertical level of max velocity map.
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sf_L51_r24.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sf_L51_r10.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sh_L51_r10.png
