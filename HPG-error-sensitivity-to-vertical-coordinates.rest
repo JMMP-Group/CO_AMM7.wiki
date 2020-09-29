@@ -95,3 +95,22 @@ Comparing sf_L51_r10 with sh_L51_r10, the velocity distributions are very simila
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_MEs_L75_r10-07.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sz_L75_r10_s39.png
 
+*Figures *
+Similar to above, but now the normalisation of the velocity is by the depth averaged climatological velocity and which gives a better sense of the magnitudes of the errors of each configuration.
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sf_L51_r24.png
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sf_L51_r10.png
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sh_L51_r10.png
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_zp_L51_rXX.png
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sz_L51_r10_s21.png
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sz_L51_r10_s26.png
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_MEs_L51_r10-07_rho.png
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_MEs_L51_r10-07.png
+
