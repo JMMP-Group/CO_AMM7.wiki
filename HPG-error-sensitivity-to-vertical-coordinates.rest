@@ -41,9 +41,21 @@ For 9 and 10, the last (wet?) t-level is linearly extrapolated to the (next?) le
 Results
 ####
 
+Domain maximum velocity
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_all_v2.png
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_MEs.png
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_z.png
+
+The first figure compares the domain maximum velocity time series for all vertical configures. The ME and hybrid z_level time-series are also shown in their own separate figures.
+
+* The current vertical coordinate setup produces large erroneous velocities as a result of allowing the levels to becomes steeply inclined to the horizontal. This is clear by comparing sf_L51_r24 with sf_L51_r10.
+* The difference between the erroneous velocities due the stretch options (Song & Haidvogel or Siddorn & Furner) appears to be relatively minor.
+* The reduced steepness of the computational levels at depth in the multi-envelope configuration appears to further reduce the errors. There does not appear to be much change when increasing the number of levels to 75 or when the linear extrapolation is used in the prj computation.
+
+
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/ke_max_tseries_all_v2.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/ke_max_tseries_z_dom_subset_v2.png
