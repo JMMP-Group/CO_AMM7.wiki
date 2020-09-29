@@ -67,9 +67,16 @@ The first figure compares the domain maximum velocity time series for all vertic
 
 This figure compares the kinetic energy in the basin resulting from the pressure gradient error for the different vertical coordinates. The figure is consistent with figure2; however the fact that KE is growing suggests that the erroneous velocities are spreading and that an equilibrium is not reached. The second panel shows that the hybrid z-level coordinates result in significantly less energetic flow overall.
 
-*Figures 3-, climatologically normalised max vertical velocity map and vertical level of max velocity map.
+======================================
+
+*Figures 3-15, map of climatologically normalised vertical maximum horizontal velocity and the vertical level of the maximum velocity*
+
+Each set of 8 panels corresponds to a different vertical coordinate configuration. The top four panels are snap shots in time of the vertical maximum of the horizontal velocity that has been divided by the climatological velocity. For each different configuration the climatological velocity is vertically interpolated on to the vertical coordinate. The bottom four panels show the level at which the maximum velocity occurs, divided by the number of wet levels. So that 1 corresponds to the bottom level and smaller values corresponds to shallower levels. The snaps shots are: t_0 (model initialised), t_1(end of day 1), t_15(end of day 15) and t_30(end of day 30).
+
+These figures give a sense of the change in spatial distribution of the erroneous velocities and a sense in time and space of the relative scale of the errors. This is useful when considered in conjunction with the domain-wide metric provided by the KE time series plots and the single point metric provided by the maximum velocity time-series. It should be noted that the climatological velocities are from the NEMO AMM7 configuration that uses the sf_L51_r24 vertical coordinates.
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sf_L51_r24.png
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sf_L51_r10.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sh_L51_r10.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_zp_L51_rXX.png
