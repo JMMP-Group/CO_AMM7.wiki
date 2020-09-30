@@ -9,4 +9,5 @@
 * [Results](https://github.com/JMMP-Group/AMM7_zgr/wiki/Results)
    * [Tidal Vertical Coord Results](https://github.com/JMMP-Group/AMM7_zgr/wiki/Tidal-sensitivities-to-vertical-coordinate-experiments)
    * [HPGE sensitivity tests](https://github.com/JMMP-Group/AMM7_zgr/wiki/HPGE-sensitivity-to-NEMO-code-initial-condition-and-lateral-viscositiy-setting)
+   * [HPG error sensitivity to vertical coordinates](https://github.com/JMMP-Group/AMM7_zgr/wiki/HPG-error-sensitivity-to-vertical-coordinates)
 * [Useful References](https://github.com/JMMP-Group/AMM7_zgr/wiki/Useful-References)
