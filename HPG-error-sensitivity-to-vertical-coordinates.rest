@@ -137,7 +137,10 @@ Conclusions
 ####
 In terms of a comparison between the different vertical coordinates, the results are by and large supportive of what is expected of the different coordinate systems based on previous studies of the pressure gradient errors associated with steeply sloping computational levels.
 
-Specifically, the current vertical coordinate system does allow significant erroneous velocities to develop along the continental slope and shelf break which at the maximum are comparable in magnitude to the climatological velocities. These errors also grow in time on the shelf and off-shelf. Reducing the allowed maximum computational slope does result in a reduction of the erroneous velocities, regardless of whether the SF, SH or ME approach is adopted.
+Specifically, the current vertical coordinate system does allow significant erroneous velocities to develop along the continental slope and shelf break which at the maximum are comparable in magnitude to the climatological velocities. These errors also grow in time on the shelf and off-shelf resulting in greater kinetic energy averaged across the model domain. Reducing the allowed maximum computational slope does result in a reduction of the erroneous velocities, regardless of whether the SF, SH or ME approach is adopted. The z-level and hybrid z-level configuration experiments had smaller erroneous velocities, as expected, because any terrain following levels are restricted to bathymetry where there are limited changes in depth. This limits the transfer of momentum about the domain (i.e. onto the shelf aswell as off-shelf) as evidenced by the considerably smaller domain averaged kinetic energy.
+
+From the stand point of reducing erroneous velocities, the hybrid z-level configuration is preferable for reducing the large absolute and relative (to the climatology) errors, while maintaining the terrain following coordinates on the shelf. The ME configurations also produce a smaller improvement over the SF and SH configurations, but also offer less stepping on the steep continental slope than the hybrid z-level configurations, which may be desirable. 
+
 
 
 
