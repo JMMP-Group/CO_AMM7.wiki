@@ -109,7 +109,7 @@ Increasing the number of levels from 51 to 75 results in a slight reduction in t
 ======================================
 
 *Figures 16-24*
-The following figures are similar to figs. 3-15; however, now the vertical maximum of the horizontal velocity is found, *and then* normalised by the depth averaged climatological vertical maximum horizontal velocity. This can overstate the size of the relative error, but it is better for a comparison of the absolute error between the different configurations because the normalisation is consistent (in 3-15 we are comparing maximum relative errors)
+The following figures are similar to figs. 3-15, but focus on the absolute errors. The first panels shows a snap shot at the time of maximum velocity (typically day 30) of the vertical maximum of the horizontal velocity, *which is then* normalised by the *depth averaged* climatological horizontal velocity. This can overstate the size of the error relative to the climatology, but it is a better diagnostic for comparison of the absolute error between the different configurations (in 3-15 we are comparing maximum relative errors). The second panels show the level at which the maximum velocity occurs, divided by the number of wet levels (as in 3-15). The third panels show the same as the second panels at the start of day 1.
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sf_L51_r24.png
 
@@ -117,13 +117,23 @@ The following figures are similar to figs. 3-15; however, now the vertical maxim
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sh_L51_r10.png
 
+Comparing sf_L51_r24 with sf_L51_r10 and sh_L51_r10 it is clear that the erroneous velocities are largest along the continental slope at depths below 800 m, extending out to deeper areas and also across the shelf break and across the broad shelf. The error along the slope appears to deepen with time. The erroneous velocities are smaller for the configurations with a stricter limit on the slope of the computational levels. The errors in the SH stretching configuration appear to be marginally smaller than with SF stretching.
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_MEs_L51_r10-07_rho.png
+
+.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_MEs_L51_r10-07.png
+
+The erroneous velocities in the ME experiments are similar again, with slightly smaller magnitudes than in the SF and SH experiments. There is a pronounced deepening of these max erroneous velocities over time. 
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_zp_L51_rXX.png
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sz_L51_r10_s21.png
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_sz_L51_r10_s26.png
 
-.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_MEs_L51_r10-07_rho.png
+The erroneous velocities with the z-level and hybrid z-level experiments are significantly smaller. The errors on the continental slope in particular no longer stand out.
 
-.. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/u_max_map_domain_cfg_MEs_L51_r10-07.png
+
+
+
 
