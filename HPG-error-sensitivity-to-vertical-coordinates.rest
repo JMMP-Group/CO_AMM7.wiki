@@ -133,6 +133,13 @@ The erroneous velocities in the ME experiments are similar again, with slightly 
 
 The erroneous velocities with the z-level and hybrid z-level experiments are significantly smaller. The errors on the continental slope in particular no longer stand out.
 
+Conclusions
+####
+In terms of a comparison between the different vertical coordinates, the results are by and large supportive of what is expected of the different coordinate systems based on previous studies of the pressure gradient errors associated with steeply sloping computational levels.
+
+Specifically, the current vertical coordinate system does allow significant erroneous velocities to develop along the continental slope and shelf break which at the maximum are comparable in magnitude to the climatological velocities. These errors also grow in time on the shelf and off-shelf. Reducing the allowed maximum computational slope does result in a reduction of the erroneous velocities, regardless of whether the SF, SH or ME approach is adopted.
+
+
 
 
 
