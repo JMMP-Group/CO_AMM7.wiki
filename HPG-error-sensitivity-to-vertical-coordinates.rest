@@ -43,11 +43,7 @@ Results
 
 *Figure 1, domain maximum velocity*
 
-.. _fig-main:
-
 .. figure:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_all_v2.png
-
-   some caption
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_MEs.png
 
@@ -77,7 +73,7 @@ This figure compares the kinetic energy in the basin resulting from the pressure
 
 Each set of 8 panels corresponds to a different vertical coordinate configuration. The top four panels are snap shots in time of the vertical maximum of the horizontal velocity that has been divided by the climatological velocity. For each different configuration the climatological velocity is vertically interpolated on to the vertical coordinate. The bottom four panels show the level at which the maximum velocity occurs, divided by the number of wet levels. So that 1 corresponds to the bottom level and smaller values corresponds to shallower levels. The snaps shots are: t_0 (model initialised), t_1(end of day 1), t_15(end of day 15) and t_30(end of day 30). The black contours are the 200 m and 800 m isobaths.
 
-These figures give a sense of the change in spatial distribution of the erroneous velocities and a sense in time and space of the relative scale of the maximum errors. This is useful when considered in conjunction with the domain-wide metric provided by the KE time series plots and the single point metric provided by the maximum velocity time-series. It should be noted that the climatological velocities are from the NEMO AMM7 configuration that uses the sf_L51_r24 vertical coordinates.
+These figures give a sense of the change in spatial distribution of the erroneous velocities and a sense in time and space of the relative scale of the maximum errors for each configuration. This is useful when considered in conjunction with the domain-wide metric provided by the KE time series plots and the single point metric provided by the maximum velocity time-series. It should be noted that the climatological velocities are from the NEMO AMM7 configuration that uses the sf_L51_r24 vertical coordinates. It should also be noted again that these figures describe the maximum relative errors for each configuration and care must be exercised when comparing against one another (i.e. use in conjunction with the other figures).
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sf_L51_r24.png
 
@@ -92,12 +88,25 @@ Comparing sf_L51_r10 with sh_L51_r10, the velocity distributions are very simila
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_zp_L51_rXX.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sz_L51_r10_s21.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sz_L51_r10_s26.png
+
+For the z-level and hybrid z-level coordinates, the relative errors are smaller and occur at levels relatively closer to the surface on the shelf. 
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_MEs_L51_r10-07.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_MEs_L51_r10-07_rho.png
+
+The max relative error magnitude and spatial distribution in the ME configurations are somewhere between the sf/sh and (hybrid) z-level configurations, with magnitudes comparable to the z-level set ups.
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130lin_domain_cfg_sz_L51_r10_s21.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/	v_max_map_t0t1t15130lin_domain_cfg_MEs_L51_r10-07.png
+
+The erroneous velocity relative to the climatology is comparatively slightly larger in magnitude when linear extrapolation is applied in the prj scheme.
+
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_MEs_L75_r10-07.png
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_map_t0t1t15130domain_cfg_sz_L75_r10_s39.png
+
+Increasing the number of levels from 51 to 75 results in a slight reduction in the erroneous offshore velocities relative to the climatology in both the ME and hybrid z-level configuration. Little appears to change on-shelf.
+
+======================================
 
 *Figures 16-24*
 The following figures are similar to figs. 3-15; however, now the vertical maximum of the horizontal velocity is found, *and then* normalised by the depth averaged climatological vertical maximum horizontal velocity. This can overstate the size of the relative error, but it is better for a comparison of the absolute error between the different configurations because the normalisation is consistent (in 3-15 we are comparing maximum relative errors)
