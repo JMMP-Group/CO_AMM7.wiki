@@ -47,7 +47,7 @@ Results
 
 .. figure:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_all_v2.png
 
-
+   some caption
 
 .. image:: http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_vcoord_sensitivity/v_max_tseries_MEs.png
 
