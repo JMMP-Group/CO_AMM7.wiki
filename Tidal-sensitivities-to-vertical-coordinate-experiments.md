@@ -44,6 +44,6 @@ the impact of running with only 4 constituents has on the analysis of the tides.
 Ideally we could revisit the sensitivity of the vertical experiments with long runs with all constituents.
 
 
-![Here we compare directly the amplitude difference between the 4 constituent run and the 15 constituent run for M2](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/HARM_DIFF_4_constituents_15_consituents.png)
-
+![Here we compare directly the amplitude difference between the 4 constituent run and the 15 constituent run for M2](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/M2_HARM_DIFF_4_constituents_15_consituents.png)
+![Here we compare directly the amplitude difference between the 4 constituent run and the 15 constituent run for S2](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/S2_HARM_DIFF_4_constituents_15_consituents.png)
 
