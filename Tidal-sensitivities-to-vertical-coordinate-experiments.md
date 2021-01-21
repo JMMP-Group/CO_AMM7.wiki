@@ -49,3 +49,5 @@ Ideally we could revisit the sensitivity of the vertical experiments with long r
 
 
 We can also compare against obs, which shows that due to the reduced amplitude of M2, S in Bristol channel etc. the analysis with all 15 constituents agrees better.
+E.G. ![see the high amplitude stats here are improves (less) in the analysis with all 15 constituents](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/PLOTS/STATS_FEW_V_ALL_AMM7_M2.svg)
+
