@@ -76,3 +76,4 @@ The runs done wit the vertical coord are all done with the default of 1026.
 
 When we compare 2 runs of V3.6 with 1020 and 1026 its clear the reference density change improves the solution in AMM7.
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY/SF12_36_1026_V_SF12_36_1020_PLOTS/2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY/SF12_36_1026_V_SF12_36_1020_PLOTS/STATS_2014_AMM7_M2.png)
