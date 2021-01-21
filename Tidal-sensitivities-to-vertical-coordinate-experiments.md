@@ -36,6 +36,13 @@ However, we can say for sure what impact the different coordinates have relative
 
 
 
+## Impact of using short runs with only 4 constituents on analysis.
+Before going further it is worth noting the impact of using only 4 tidal constituents in the analysis for the short runs.
+
+To address that 2 long runs (2 years) with 15 constituents and just 4 have been run and we can inter-compare these to estimate
+the impact of running with only 4 constituents has on the analysis of the tides.
+Ideally we could revisit the sensitivity of the vertical experiments with long runs with all constituents.
+
 
 
 
