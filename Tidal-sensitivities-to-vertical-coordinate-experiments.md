@@ -78,3 +78,17 @@ When we compare 2 runs of V3.6 with 1020 and 1026 its clear the reference densit
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY/SF12_36_1026_V_SF12_36_1020_PLOTS/2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY/SF12_36_1026_V_SF12_36_1020_PLOTS/STATS_2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY//M2_HARM_DIFF_REF1010_REF1026.png)
+
+### Bathymetry
+
+This was prompted by the better performance of AMM15 with TPXO tides. It doesn't underestimate the tides at the shelf break as in AMM7 and yet still does a pretty good job n Bristol Channel etc.
+
+It's underlying bathy is that of EMODNET. I did a very quick rough and ready interpolation of that to AMM7 grid.
+I didn't spend time fixing issue with LSM or pre-smoothed  etc which would likely be required to get a reasonable EMODNET version of AMM7
+but while time might not be finite, my time is finite.
+
+It's pretty clear that the ruggedness of the AMMy7 bathy in the Celtic sea is very low compared to AMM15 and EMODNET.
+Some of that will be down to resolution loss, but it appears that some must be down tr either too much pre smoothing
+or its source inputs the NOOS bathy.
+
+
