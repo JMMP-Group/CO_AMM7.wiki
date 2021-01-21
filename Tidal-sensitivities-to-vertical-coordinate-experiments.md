@@ -65,4 +65,6 @@ M2 Amplitude FES V Oper
 
 when we compare like for like run with just the tidal forcing changed we can see that at the shelf break compared to observations the FES2014 run is better. This increases the amplitude on shelf so areas that are already too large are even more so despite, better amplitude at the shelf break. I am inclined to think that the AMM7 model is thus doing well only because of the tides being too weak and so we may be highlighting further AMM7 issues. Note in AMM15 there is not such bias at the shelf break and the tides in Bristol channel are pretty good.
 
+
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/FESTIDES_V_OPTIDES/CO6.2_1026_Fla_tides_V_CO6.2_1026_FES2014_Tides_PLOTS/2014_AMM7_M2.png)
+In the above A run wit FES2014 tides and Wit the oper tides are compared to observations. As the amplitude is larger at rtghe shelf break in FES2014, it agrees better with observations here. However, on shelf it is generally worse, except the Irsih Sea, as AMM7 is generally overestimating M2 so a further increase in Amplitude degrades things further. 
