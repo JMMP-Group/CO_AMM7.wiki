@@ -85,10 +85,11 @@ This was prompted by the better performance of AMM15 with TPXO tides. It doesn't
 
 It's underlying bathy is that of EMODNET. I did a very quick rough and ready interpolation of that to AMM7 grid.
 I didn't spend time fixing issue with LSM or pre-smoothed  etc which would likely be required to get a reasonable EMODNET version of AMM7
-but while time might not be finite, my time is finite.
+but while time might not be finite, my time is finite. Clearly The Baltic has a problem in EMODNET case as a result.
 
 It's pretty clear that the ruggedness of the AMMy7 bathy in the Celtic sea is very low compared to AMM15 and EMODNET.
 Some of that will be down to resolution loss, but it appears that some must be down tr either too much pre smoothing
 or its source inputs the NOOS bathy.
 
-
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/NOOS_V_EMODNET/M2_HARM_DIFF_NOOS_EMODNET.png
+)
