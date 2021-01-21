@@ -52,3 +52,11 @@ We can also compare against obs, which shows that due to the reduced amplitude o
 E.G. ![see the high amplitude stats here are improves (less) in the analysis with all 15 constituents](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/PLOTS/STATS_FEW_V_ALL_AMM7_M2.svg)
 
 Note some extra refinement with regard to nodal modulation over the period of the run is also needed for longer runs
+
+### Tidal forcing data set
+
+It looks like in the default run that the tides are weak at the shelf break.
+I did a quick interpolation of FES2014 tides to the AMM7 grid. It looks like something might be wrong with it or  the op tide at the northern bdy, worth investigating further but beyond scope here (FES is 2D domain wide , whereas oper is specific to each bdy segment)
+however , ignoring  that its clear that the M2 amplitude in Biscay, emanating from the southern  boundary is larger in FES2014.
+
+when we compare like for like run with just the tidal forcing changed we can see that at the shelf break compared to observations the FES2014 run is better. This increases the amplitude on shelf so areas that are already too larger are even more so despite, better amplitude at the shelf break. I am inclined to think that the AMM7 model is thus doing well because of the tides being too weak and so we may be highlighting further AMM7 issues. Not in AMM15 there is not such bias at the shelf break and the tides in Bristol channel are pretty good.
