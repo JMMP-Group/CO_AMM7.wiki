@@ -43,13 +43,15 @@ To address that 2 long runs (2 years) with 15 constituents and just 4 have been 
 the impact of running with only 4 constituents has on the analysis of the tides.
 Ideally we could revisit the sensitivity of the vertical experiments with long runs with all constituents.
 
-
+Here we compare directly the amplitude difference between the 4 constituent run and the 15 constituent run for M2
 ![Here we compare directly the amplitude difference between the 4 constituent run and the 15 constituent run for M2](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/M2_HARM_DIFF_4_constituents_15_constituents.png)
+Here we compare directly the amplitude difference between the 4 constituent run and the 15 constituent run for S2
 ![Here we compare directly the amplitude difference between the 4 constituent run and the 15 constituent run for S2](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/S2_HARM_DIFF_4_constituents_15_constituents.png)
 
 
 We can also compare against obs, which shows that due to the reduced amplitude of M2, S2 in Bristol channel etc. the analysis with all 15 constituents agrees better.
-E.G. ![see the high amplitude stats here are improves (less) in the analysis with all 15 constituents](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/PLOTS/STATS_FEW_V_ALL_AMM7_M2.svg)
+E.G. see the high amplitude stats here are improves (less) in the analysis with all 15 constituents.
+see the high amplitude stats here are improves (less) in the analysis with all 15 constituents ![see the high amplitude stats here are improves (less) in the analysis with all 15 constituents](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/PLOTS/STATS_FEW_V_ALL_AMM7_M2.svg)
 
 Note some extra refinement with regard to nodal modulation over the period of the run is also needed for longer runs
 
@@ -58,7 +60,7 @@ Note some extra refinement with regard to nodal modulation over the period of th
 It looks like in the default run that the tides are weak at the shelf break.
 I did a quick interpolation of FES2014 tides to the AMM7 grid. It looks like something might be wrong with it or  the op tide at the northern bdy, worth investigating further but beyond scope here (FES is 2D domain wide , whereas oper is specific to each bdy segment)
 however , ignoring  that its clear that the M2 amplitude in Biscay, emanating from the southern  boundary is larger in FES2014.
-
+M2 Amplitude FES V Oper
  ![M2 Amplitude FES V Oper](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/FESTIDES_V_OPTIDES/M2_HARM_DIFF_FES_TIDES_OPER_TIDES.png)
 
 when we compare like for like run with just the tidal forcing changed we can see that at the shelf break compared to observations the FES2014 run is better. This increases the amplitude on shelf so areas that are already too larger are even more so despite, better amplitude at the shelf break. I am inclined to think that the AMM7 model is thus doing well because of the tides being too weak and so we may be highlighting further AMM7 issues. Not in AMM15 there is not such bias at the shelf break and the tides in Bristol channel are pretty good.
