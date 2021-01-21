@@ -105,3 +105,14 @@ we can also compare a run with FES tides
 
 
 # Actual Vertical Coordinate Sensitivities
+
+## Multi Envelope L51  R10 04
+
+This ME approach uses rmax of 04 so more likely to have a stronger effect.
+
+The M2 tide compared to the base run is generally worse. Where amplitudes were too large previously there are larger again for this ME configuration. Not just Bristol, St. Malo but also Aberdeen, The Wash.
+
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/2014_AMM7_S2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/STATS_2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/STATS_2014_AMM7_S2.png)
