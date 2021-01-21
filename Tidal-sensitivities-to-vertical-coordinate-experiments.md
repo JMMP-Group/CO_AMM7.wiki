@@ -68,3 +68,10 @@ when we compare like for like run with just the tidal forcing changed we can see
 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/FESTIDES_V_OPTIDES/CO6.2_1026_Fla_tides_V_CO6.2_1026_FES2014_Tides_PLOTS/2014_AMM7_M2.png)
 In the above A run wit FES2014 tides and Wit the oper tides are compared to observations. As the amplitude is larger at the shelf break in FES2014, it agrees better with observations here. However, on shelf it is generally worse, except the Irish Sea, as AMM7 is generally overestimating M2 so a further increase in Amplitude degrades things further. 
+
+### Ref Density
+
+The default ref density used in 4.0.2 is 1026 However, in CO6 NEMO3.6, it is change to 1020.
+The runs done wit the vertical coord are all done with the default of 1026.
+
+When we compare 2 runs of V3.6 with 1020 and 1026 its clear the reference density change improves the solution in AMM7.
