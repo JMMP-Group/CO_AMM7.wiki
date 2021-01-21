@@ -102,3 +102,6 @@ we can also compare a run with FES tides
 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/NOOS_V_EMODNET/CO6.2_1026_FES_EMOD_V_CO6.2_1026_FES_NOOS_PLOTS/STATS_2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/NOOS_V_EMODNET/CO6.2_1026_FES_EMOD_V_CO6.2_1026_FES_NOOS_PLOTS/2014_AMM7_M2.png)
+
+
+# Actual Vertical Coordinate Sensitivities
