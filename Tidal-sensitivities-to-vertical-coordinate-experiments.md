@@ -3,6 +3,7 @@
 
 [Click Here for the full set of plots for all constituents and vertical coordinates](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/)
 
+
 Here we run a quick set of experiments with a subset of the candidate vertical coordinates in AMM7
 
 
@@ -19,6 +20,9 @@ A separate experiment has shown that an experiment started in March from rest qu
 so the 21 days used as spin up is certainly more than enough.
 ![Convergence of barotropic tides from cold started run to fully spun up run](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/Compare_Spin_up_Tides_M2_S2_K1_O1_AMM7.svg)
 
+
+An earlier version of this page had a bug in the HPG code used and the analysis is thus incorrect. Here we review rusn with a fresh run in NEMO 4.0.2 with correct HPG code.
+([Old incorrect plots are still available here](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/old_tide_exp_incorrect_hpg_code/)
 
 
 
