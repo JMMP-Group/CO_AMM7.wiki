@@ -21,8 +21,19 @@ so the 21 days used as spin up is certainly more than enough.
 ![Convergence of barotropic tides from cold started run to fully spun up run](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/Compare_Spin_up_Tides_M2_S2_K1_O1_AMM7.svg)
 
 
-An earlier version of this page had a bug in the HPG code used and the analysis is thus incorrect. Here we review rusn with a fresh run in NEMO 4.0.2 with correct HPG code.
-([Old incorrect plots are still available here](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/old_tide_exp_incorrect_hpg_code/)
+An earlier version of this page had a bug in the HPG code used and the analysis is thus incorrect. Here we review runs with a fresh run in NEMO 4.0.2 with correct HPG code.
+([Old incorrect plots are still available here](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/old_tide_exp_incorrect_hpg_code/) )
+
+Some important caveats are needed with respect to the short runs with only M2,S2,K1 and O1.
+* The 4 constituent runs will have too large M2 in large tidal areas such as Bristol Channel, This is important as AMM7 runs typically over do the amplitude here. 
+* It looks like the NOOS bathymetry used to derive the AMM7 domain is too smooth and lacks details on the celtic shelf that also reduce the amplitude on Bristol Channel. 
+* The tidal data set used for AMM7 looks like it results in too low an amplitude at the Celtic shelf break. When we change to FES tides, the amplitude at the shelf break is closer to obs, but consequently the amplitude in Bristol is even larger again.
+
+
+For these reasons above care needs to be take with regards to interpretation of Model V Obs for the short runs with only 4 constituents using the operational Bathy and Tidal forcing.
+
+However, we can say for sure what impact the different coordinates have relative to the the base configuration of 51_LEV_SF12_RMAX_24 by directly inter-comparing the  fields  of amplitude  and phase.
+
 
 
 
