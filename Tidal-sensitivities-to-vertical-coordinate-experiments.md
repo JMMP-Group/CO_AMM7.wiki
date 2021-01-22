@@ -127,7 +127,7 @@ Slightly less z like steps but statistically pretty similar to 04 case.
 
 The Direct field comparison for M2 Amplitude Versus L51 SF12 RMAX 24 is:
 
-![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/M2_HARM_DIFF_L51_SF12_024_L51_ME_07.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/M2_HARM_DIFF_L51_ME_07_L51_SF12_024.png)
 
 This highlights the increased Amplitude in Bristol channel and Celtic Sea
 
