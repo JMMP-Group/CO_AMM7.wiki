@@ -1,4 +1,10 @@
 # Assessment of primary tidal constituents against obs in AMM7 with reference to SF12 51 Level RMAX=0.24 as the current benchmark
+# Table of Contents
+1. [Impact of using short runs with only 4 constituents on analysis.](#Impact_Short)
+1. [Tidal forcing data set (FES versus Operational Tides)](#FES)
+1. [Density](#Density) 
+1. [Bathymetry](#Bathy)
+1. [Actual Vertical Coordinate Sensitivities](#Actual)
 
 
 [Click Here for the full set of plots for all constituents and vertical coordinates](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/)
@@ -35,8 +41,8 @@ For these reasons above care needs to be take with regards to interpretation of 
 However, we can say for sure what impact the different coordinates have relative to the the base configuration of 51_LEV_SF12_RMAX_24 by directly inter-comparing the  fields  of amplitude  and phase.
 
 
-
-## Impact of using short runs with only 4 constituents on analysis.
+<a name="Impact_Short"></a>
+## Impact of using short runs with only 4 constituents on analysis
 Before going further it is worth noting the impact of using only 4 tidal constituents in the analysis for the short runs.
 
 To address that 2 long runs (2 years) with 15 constituents and just 4 have been run and we can inter-compare these to estimate
@@ -55,7 +61,7 @@ see the high amplitude stats here are improved (less) in the analysis with all 1
 
 Note some extra refinement with regard to nodal modulation over the period of the run is also needed for longer runs
 (this is taken account of in the analysis scripts)
-
+<a name="FES"></a>
 ### Tidal forcing data set (FES versus Operational Tides)
 
 It looks like in the default run that the tides are weak at the shelf break.
@@ -69,7 +75,7 @@ when we compare like for like run with just the tidal forcing changed we can see
 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/FESTIDES_V_OPTIDES/CO6.2_1026_Fla_tides_V_CO6.2_1026_FES2014_Tides_PLOTS/2014_AMM7_M2.png)
 In the above a run wit FES2014 tides and with the operational tides are compared to observations. As the amplitude is larger at the shelf break in FES2014, it agrees better with observations here. However, on shelf it is generally worse, except the Irish Sea, as AMM7 is generally overestimating M2 so a further increase in Amplitude degrades things further. 
-
+<a name="Density"></a>
 ### Ref Density
 
 The default ref density used in 4.0.2 is 1026 . however, in CO6 NEMO3.6, it is changed to 1020.
@@ -79,7 +85,7 @@ When we compare 2 runs of V 3.6 with 1020 and 1026 it's clear the reference dens
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY/SF12_36_1026_V_SF12_36_1020_PLOTS/2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY/SF12_36_1026_V_SF12_36_1020_PLOTS/STATS_2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY//M2_HARM_DIFF_REF1010_REF1026.png)
-
+<a name="Bathy"></a>
 ### Bathymetry
 
 This was prompted by the better performance of AMM15 with TPXO tides. It doesn't underestimate the tides at the shelf break as in AMM7 and yet still does a pretty good job n Bristol Channel etc.
@@ -105,6 +111,7 @@ we can also compare a run with FES tides
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/NOOS_V_EMODNET/CO6.2_1026_FES_EMOD_V_CO6.2_1026_FES_NOOS_PLOTS/2014_AMM7_M2.png)
 
 
+<a name="Impact_Short"></a>
 # Actual Vertical Coordinate Sensitivities
 ## Multi Envelope
 ### Multi Envelope L51  R10 04
