@@ -113,18 +113,28 @@ This ME approach uses rmax of 04 so more likely to have a stronger effect.
 The M2 tide compared to the base run is generally worse. Where amplitudes were too large previously there are larger again for this ME configuration. Not just Bristol, St. Malo but also Aberdeen, The Wash.
 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/2014_AMM7_M2.png)
-![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/2014_AMM7_S2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/STATS_2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/2014_AMM7_S2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-04_PLOTS/STATS_2014_AMM7_S2.png)
 
 ### Multi Envelope L51 R10 07 
 Slightly less z like steps but statistically pretty similar to 04 case.
 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/2014_AMM7_M2.png)
-![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/2014_AMM7_S2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/STATS_2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/2014_AMM7_S2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/STATS_2014_AMM7_S2.png)
 
 The Direct field comparison for M2 Amplitude Versus L51 SF12 RMAX 24 is:
+
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/M2_HARM_DIFF_L51_SF12_024_L51_ME_07.png)
+
 This highlights the increased Amplitude in Bristol channel and Celtic Sea
+
+### SZ L51 R10 S21
+This is a closer match to the reference SF12 RMX 24  configuration than the ME case but it also has larger tides in Bristol etc.
+
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/STATS_2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/2014_AMM7_S2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/STATS_2014_AMM7_S2.png)
