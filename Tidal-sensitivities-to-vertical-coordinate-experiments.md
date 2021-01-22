@@ -138,3 +138,7 @@ This is a closer match to the reference SF12 RMX 24  configuration than the ME c
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/STATS_2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/2014_AMM7_S2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/STATS_2014_AMM7_S2.png)
+
+The Direct field comparison for M2 Amplitude Versus L51 SF12 RMAX 24 is:
+
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/M2_HARM_DIFF_SZ_L51_R10_S21_L51_SF12_024.png)
