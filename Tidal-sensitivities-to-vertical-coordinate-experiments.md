@@ -1,9 +1,9 @@
 # Assessment of primary tidal constituents against obs in AMM7 with reference to SF12 51 Level RMAX=0.24 as the current benchmark
 # Table of Contents
 1. [Impact of using short runs with only 4 constituents on analysis.](#Impact_Short)
-1. [Tidal forcing data set (FES versus Operational Tides)](#FES)
-1. [Density](#Density) 
-1. [Bathymetry](#Bathy)
+    1. [Tidal forcing data set (FES versus Operational Tides)](#FES)
+    1. [Reference Density](#Density) 
+    1. [Bathymetry](#Bathy)
 1. [Actual Vertical Coordinate Sensitivities](#Actual)
 
 
