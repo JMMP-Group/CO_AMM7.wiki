@@ -1,6 +1,7 @@
 # Assessment of primary tidal constituents against obs in AMM7 with reference to SF12 51 Level RMAX=0.24 as the current benchmark
 # Table of Contents
-1. [Impact of using short runs with only 4 constituents on analysis.](#Impact_Short)
+1. Overview of model runs and caveats about shorter runs and AMM7 forgings and bathy
+    1. [Impact of using short runs with only 4 constituents on analysis.](#Impact_Short)
     1. [Tidal forcing data set (FES versus Operational Tides)](#FES)
     1. [Reference Density](#Density) 
     1. [Bathymetry](#Bathy)
