@@ -25,8 +25,8 @@ An earlier version of this page had a bug in the HPG code used and the analysis 
 ([Old incorrect plots are still available here](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/old_tide_exp_incorrect_hpg_code/) )
 
 Some important caveats are needed with respect to the short runs with only M2,S2,K1 and O1.
-* The 4 constituent runs will have too large M2 in large tidal areas such as Bristol Channel, This is important as AMM7 runs typically over do the amplitude here. 
-* It looks like the NOOS bathymetry used to derive the AMM7 domain is too smooth and lacks details on the celtic shelf that also reduce the amplitude on Bristol Channel. 
+* The 4 constituent runs will have too large M2 in large tidal areas such as Bristol Channel. This is important as AMM7 runs typically over do the amplitude here. 
+* It looks like the NOOS bathymetry used to derive the AMM7 domain is too smooth and lacks details on the Celtic Shelf that also reduce the amplitude on Bristol Channel. 
 * The tidal data set used for AMM7 looks like it results in too low an amplitude at the Celtic shelf break. When we change to FES tides, the amplitude at the shelf break is closer to obs, but consequently the amplitude in Bristol is even larger again.
 
 
@@ -50,31 +50,32 @@ Here we compare directly the amplitude difference between the 4 constituent run 
 
 
 We can also compare against obs, which shows that due to the reduced amplitude of M2, S2 in Bristol channel etc. the analysis with all 15 constituents agrees better.
-E.G. see the high amplitude stats here are improves (less) in the analysis with all 15 constituents.
-see the high amplitude stats here are improves (less) in the analysis with all 15 constituents ![see the high amplitude stats here are improves (less) in the analysis with all 15 constituents](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/PLOTS/STATS_FEW_V_ALL_AMM7_M2.svg)
+E.G. see the high amplitude stats here are improved (less) in the analysis with all 15 constituents.
+see the high amplitude stats here are improved (less) in the analysis with all 15 constituents ![see the high amplitude stats here are improves (less) in the analysis with all 15 constituents](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/4_constit_v_15_constit/PLOTS/STATS_FEW_V_ALL_AMM7_M2.svg)
 
 Note some extra refinement with regard to nodal modulation over the period of the run is also needed for longer runs
+(this is taken account of in the analysis scripts)
 
 ### Tidal forcing data set (FES versus Operational Tides)
 
 It looks like in the default run that the tides are weak at the shelf break.
 I did a quick interpolation of FES2014 tides to the AMM7 grid. It looks like something might be wrong with it or  the op tide at the northern bdy, worth investigating further but beyond scope here (FES is 2D domain wide , whereas oper is specific to each bdy segment)
-however , ignoring  that its clear that the M2 amplitude in Biscay, emanating from the southern  boundary is larger in FES2014.
+however, ignoring  that it's clear that the M2 amplitude in Biscay, emanating from the southern  boundary is larger in FES2014.
 M2 Amplitude FES V Oper
  ![M2 Amplitude FES V Oper](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/FESTIDES_V_OPTIDES/M2_HARM_DIFF_FES_TIDES_OPER_TIDES.png)
 
-when we compare like for like run with just the tidal forcing changed we can see that at the shelf break compared to observations the FES2014 run is better. This increases the amplitude on shelf so areas that are already too large are even more so despite, better amplitude at the shelf break. I am inclined to think that the AMM7 model is thus doing well only because of the tides being too weak and so we may be highlighting further AMM7 issues. Note in AMM15 there is not such bias at the shelf break and the tides in Bristol channel are pretty good.
+when we compare like for like run with just the tidal forcing changed we can see that at the shelf break compared to observations the FES2014 run is better. This increases the amplitude on shelf so areas that are already too large are even more so despite, better amplitude at the shelf break. I am inclined to think that the AMM7 model is thus doing well only because of the tides being too weak and so we may be highlighting further AMM7 issues. Note in AMM15 there is not such bias at the shelf break and the tides in Bristol channel are comparatively good.
 
 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/FESTIDES_V_OPTIDES/CO6.2_1026_Fla_tides_V_CO6.2_1026_FES2014_Tides_PLOTS/2014_AMM7_M2.png)
-In the above A run wit FES2014 tides and Wit the oper tides are compared to observations. As the amplitude is larger at the shelf break in FES2014, it agrees better with observations here. However, on shelf it is generally worse, except the Irish Sea, as AMM7 is generally overestimating M2 so a further increase in Amplitude degrades things further. 
+In the above a run wit FES2014 tides and with the operational tides are compared to observations. As the amplitude is larger at the shelf break in FES2014, it agrees better with observations here. However, on shelf it is generally worse, except the Irish Sea, as AMM7 is generally overestimating M2 so a further increase in Amplitude degrades things further. 
 
 ### Ref Density
 
-The default ref density used in 4.0.2 is 1026 However, in CO6 NEMO3.6, it is change to 1020.
-The runs done wit the vertical coord are all done with the default of 1026.
+The default ref density used in 4.0.2 is 1026 . however, in CO6 NEMO3.6, it is changed to 1020.
+The runs done with the vertical coordinate are all done with the default of 1026.
 
-When we compare 2 runs of V3.6 with 1020 and 1026 its clear the reference density change improves the solution in AMM7.
+When we compare 2 runs of V 3.6 with 1020 and 1026 it's clear the reference density change improves the solution in AMM7.
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY/SF12_36_1026_V_SF12_36_1020_PLOTS/2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY/SF12_36_1026_V_SF12_36_1020_PLOTS/STATS_2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/REF_DENSITY//M2_HARM_DIFF_REF1010_REF1026.png)
@@ -84,16 +85,16 @@ When we compare 2 runs of V3.6 with 1020 and 1026 its clear the reference densit
 This was prompted by the better performance of AMM15 with TPXO tides. It doesn't underestimate the tides at the shelf break as in AMM7 and yet still does a pretty good job n Bristol Channel etc.
 
 It's underlying bathy is that of EMODNET. I did a very quick rough and ready interpolation of that to AMM7 grid.
-I didn't spend time fixing issue with LSM or pre-smoothed  etc which would likely be required to get a reasonable EMODNET version of AMM7
+I didn't spend time fixing issue with LSM or pre-smoothed  etc. which would likely be required to get a reasonable EMODNET version of AMM7
 but while time might not be finite, my time is finite. Clearly The Baltic has a problem in EMODNET case as a result.
 
-It's pretty clear that the ruggedness of the AMMy7 bathy in the Celtic sea is very low compared to AMM15 and EMODNET.
-Some of that will be down to resolution loss, but it appears that some must be down tr either too much pre smoothing
-or its source inputs the NOOS bathy.
+It's pretty clear that the ruggedness of the AMM7 bathy in the Celtic sea is very low compared to AMM15 and EMODNET.
+Some of that will be down to resolution loss, but it appears that some must be down to either too much pre-smoothing
+or detail lacking in its source input,  the NOOS bathy.
 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/NOOS_V_EMODNET/M2_HARM_DIFF_NOOS_EMODNET.png
 )
-Here the comparison with original tides that tend to underdoo the tides at the shelf break
+Here the comparison with original tides that tend to underdo the tides at the shelf break
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/NOOS_V_EMODNET/CO6.2_1026_NOOS_V_CO6.2_1026_EMOD_PLOTS/STATS_2014_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/NOOS_V_EMODNET/CO6.2_1026_NOOS_V_CO6.2_1026_EMOD_PLOTS/2014_AMM7_M2.png)
 Here it actually under does the tides,
