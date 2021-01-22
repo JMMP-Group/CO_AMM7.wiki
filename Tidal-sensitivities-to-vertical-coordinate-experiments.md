@@ -8,7 +8,8 @@
     1. ME
           1. [Multi Envelope L51  R10 04](#ME_L51_R10_04)
           1. [Multi Envelope L51  R10 07](#ME_L51_R10_07)
-
+    1. SZ
+          1. [SZ_L51_R10_S21](#SZ_L51_R10_S21)
 
 [Click Here for the full set of plots for all constituents and vertical coordinates](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/)
 
@@ -143,7 +144,9 @@ The Direct field comparison for M2 Amplitude Versus L51 SF12 RMAX 24 is:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/M2_HARM_DIFF_L51_ME_07_L51_SF12_024.png)
 
 This highlights the increased Amplitude in Bristol channel and Celtic Sea
+
 ## SZ
+<a name="SZ_L51_R10_S21"></a>
 ### SZ L51 R10 S21
 This is a closer match to the reference SF12 RMX 24  configuration than the ME case but it also has larger tides in Bristol etc.
 
