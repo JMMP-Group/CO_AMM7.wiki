@@ -145,3 +145,11 @@ The Direct field comparison for M2 Amplitude Versus L51 SF12 RMAX 24 is:
 
 Note at the shelf break there as some interesting differences at the small scale.
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/M2_HARM_DIFF_SHELF_BREAK_L51_SF12_024_sz_L51_r10_s21.png)
+
+### ZP_L101_RXX
+
+Here we compare a 100 level ZP run
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_51_R24_V_zp_L101_rXX_PLOTS/2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_51_R24_V_zp_L101_rXX_PLOTS/STATS_2014_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_51_R24_V_zp_L101_rXX_PLOTS/2014_AMM7_S2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_51_R24_V_zp_L101_rXX_PLOTS/STATS_2014_AMM7_S2.png)
