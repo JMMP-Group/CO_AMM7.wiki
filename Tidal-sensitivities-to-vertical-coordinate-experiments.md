@@ -162,4 +162,4 @@ and smaller tides in the Irish Sea. Clearly we wan to avoid z like stepping if p
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_zp_L101_rXX_L51_SF12_024.png)
 
 
-# Coming Soon!, Longer tuns with ME, SZ SF12 24 SF12 01  with all 15  constituents 
+# Coming Soon!, Longer runs with ME, SZ SF12 24 SF12 01  with all 15  constituents 
