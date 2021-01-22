@@ -5,7 +5,8 @@
     1. [Reference Density](#Density) 
     1. [Bathymetry](#Bathy)
 1. [Actual Vertical Coordinate Sensitivities](#Actual)
-
+    1. ME
+          1. [Multi Envelope L51  R10 04](#ME_L51_R10_04)
 
 [Click Here for the full set of plots for all constituents and vertical coordinates](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/)
 
@@ -113,7 +114,9 @@ we can also compare a run with FES tides
 
 <a name="Actual"></a>
 # Actual Vertical Coordinate Sensitivities
+
 ## Multi Envelope
+<a name="ME_L51_R10_04"></a>
 ### Multi Envelope L51  R10 04
 
 This ME approach uses rmax of 04 so more likely to have a stronger effect.
@@ -138,7 +141,7 @@ The Direct field comparison for M2 Amplitude Versus L51 SF12 RMAX 24 is:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_MEs_L51_r10-07_PLOTS/M2_HARM_DIFF_L51_ME_07_L51_SF12_024.png)
 
 This highlights the increased Amplitude in Bristol channel and Celtic Sea
-
+## SZ
 ### SZ L51 R10 S21
 This is a closer match to the reference SF12 RMX 24  configuration than the ME case but it also has larger tides in Bristol etc.
 
@@ -154,6 +157,7 @@ The Direct field comparison for M2 Amplitude Versus L51 SF12 RMAX 24 is:
 Note at the shelf break there are some interesting differences at the small scale.
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/base_402_V_sz_L51_r10_s21_PLOTS/M2_HARM_DIFF_SHELF_BREAK_L51_SF12_024_sz_L51_r10_s21.png)
 
+## Z partial Step
 ### ZP_L101_RXX
 
 Here we compare a 100 level ZP run. It is pretty much universally worse than the reference run.
