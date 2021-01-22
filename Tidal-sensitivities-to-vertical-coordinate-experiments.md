@@ -156,4 +156,4 @@ Here we compare a 100 level ZP run. It is pretty much universally worse than the
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/SF12_51_R24_V_zp_L101_rXX_PLOTS/STATS_2014_AMM7_S2.png)
 
 Looking at the field difference,
-![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_zp_L101_rXX_L51_SF12_024.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_zp_L101_rXX_L51_SF12_024.pngg)
