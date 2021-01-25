@@ -189,7 +189,15 @@ and smaller tides in the Irish Sea. Clearly we wan to avoid z like stepping if p
  
 <a name="2year"></a>
 # 2 Year Year Runs with  15 Constituents
+
+Beacsue the experiments are now closer together with the last summer's bug removed and the demonstrated overestimation of M2 when using only 4 constituents, we re-run with 15 constituents as in oper AMM15 for 2 years. Mean Nodal corrections are applied over the 2 years.
+
 <a name="L51_SF12_24_V_L51_SF12_10_15"></a>
 ## SF12 R24 V R10 15 constituents
+Before revisiting the ME and SZ configurations, we compare the case with SF12 and RMAX=10 (more simlar to wht AMM15 has)
 
+We do this as in effect this will be more like the candidate ME and SZ  configurations in terms of imposed steps and are interested if it has similar biases.
+
+Here we show M2 RMAX 24 V RMAX 10
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_L51_SF12_10_PLOTS/2013_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_L51_SF12_10_PLOTS/STATS_2013_AMM7_M2.png)
