@@ -191,7 +191,7 @@ and smaller tides in the Irish Sea. Clearly we wan to avoid z like stepping if p
 # 2 Year Year Runs with  15 Constituents
 
 Beacsue the experiments are now closer together with the last summer's bug removed and the demonstrated overestimation of M2 when using only 4 constituents, we re-run with 15 constituents as in oper AMM15 for 2 years. Mean Nodal corrections are applied over the 2 years.
-
+Note reference density remains 1026 (not 1020 as in 3.6 operation AMM7), use old tidal forcing and op bathy.
 <a name="L51_SF12_24_V_L51_SF12_10_15"></a>
 ## SF12 R24 V R10 15 constituents
 Before revisiting the ME and SZ configurations, we compare the case with SF12 and RMAX=10 (more simlar to wht AMM15 has)
@@ -201,3 +201,9 @@ We do this as in effect this will be more like the candidate ME and SZ  configur
 Here we show M2 RMAX 24 V RMAX 10
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_L51_SF12_10_PLOTS/2013_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_L51_SF12_10_PLOTS/STATS_2013_AMM7_M2.png)
+
+Here the stats show that the RMAX 10 case in M2 amplitude has an RMSE of *13.269cm* compared to *11.035* of RMAX 24.
+The amplitude  is almost universally worse in spatial plots in Rmax=10 case both for amplitude and phase. 
+Weaker in the Irish Sea where Rmax=24 was already weaker, larger in Bristol Channel where it as already larger.
+The direct field differences are here:
+
