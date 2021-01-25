@@ -224,7 +224,7 @@ Here we compare it to the the reference of SF12 Rmax 0.24
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/2013_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/STATS_2013_AMM7_M2.png)
 
-The RMSE is is similar to SF12 with an rmax of 10, **13.439 cm** versus **13.269 cm**, but wher it is different to SF12 RMAX 24 is a bit different. The North Sea coast is actually pretty similar to SF12 RMAX 24 which iss not the case for SF12 RMAX 10.
+The RMSE is is similar to SF12 with an rmax of 10, **13.439 cm** versus **13.269 cm**, but where it is different to SF12 RMAX 24 is a bit different. The North Sea coast is actually pretty similar to SF12 RMAX 24 which is not the case for SF12 RMAX 10.
 Indeed the Mean errors for M2 Amplitude are 
 
 |  Type | SF12 RMAX 24 | SF12 RMAX 10| ME RMAX 07 |
@@ -255,9 +255,11 @@ This fills out the error table for amplitude:
 | Mean Error | 2.53 cm   |    2.28  cm | 4.07 cm | 3.84 cm |
 | RMSE | 11.035 cm | 13.269 cm | 13.439 cm | 12.689 cm| 
 
-So of the long runs for M2 ampl it is the closes to the reference though still roughly RMSE 2 cm worse.
+So of the long runs for M2 amplitude it is the closes to the reference though still roughly RMSE 2 cm worse.
 
-It has similar patterns of difference to SF12 RMAX 24 as the ME case with it tending to over do the amplitude in Bristol Channetl etc.
+It has similar patterns of difference to SF12 RMAX 24 as the ME case with it tending to over do the amplitude in Bristol Channel etc.
 
 The Direct field difference with SF12 Rmax 24 is : 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_L51_SF12_24_SZ_L51_R10_S21.png)
+
+Which as expected has similar difference fields but by less degree to the ME comparison with SF12 RMAX 24.
