@@ -215,4 +215,10 @@ So although areas where it over amplifies might bess less then ME or SZ it acqui
 ## ME 15 Constit
 <a name="MEs-L51_rmax-0.07_15"></a>
 ### MEs-L51_rmax-0.07 15 constituents
+WE revisit the ME L51 RMAX 0.07 cas but with the 15 constituents
+
+Here we compare it to the the reference of SF12 Rmax 0.24 
+
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/2013_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/STATS_2013_AMM7_M2.png)
 
