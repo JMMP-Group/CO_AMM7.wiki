@@ -206,4 +206,4 @@ Here the stats show that the RMAX 10 case in M2 amplitude has an RMSE of *13.269
 The amplitude  is almost universally worse in spatial plots in Rmax=10 case both for amplitude and phase. 
 Weaker in the Irish Sea where Rmax=24 was already weaker, larger in Bristol Channel where it as already larger.
 The direct field differences are here:
-
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_L51_SF12_24_L51_SF12_10.png)
