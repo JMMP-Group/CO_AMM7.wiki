@@ -232,3 +232,4 @@ so that the ME case tends  have larger errors where the model is already large, 
 
 The Mean difference in the M2 Amplitude field is:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_L51_SF12_24_MEs-L51_rmax-0.07.png)
+AS expected much less difference in North Sea, Irish Sea, etc but larger difference in the Bristol Channel.
