@@ -225,6 +225,6 @@ Here we compare it to the the reference of SF12 Rmax 0.24
 The RMSE is is similar to SF12 with an rmax of 10, **13.439 cm** versus **13.269 cm**, btu wher eit is different to SF12 RMAX 24 is a bit different. The Noorth Sea cose is actually pretty similar to SF12 RMAX 24 which iss not the case for SF12 RMAX 10.
 Indeed the Mean errors for M2 AMplitude are 
 
-| | SF12 RMAX 24 | SF12 RMAX 10| ME RMAX 07 |
-| | ----------- | ----------- | ---------|
+|  Type | SF12 RMAX 24 | SF12 RMAX 10| ME RMAX 07 |
+|------|----------- | ----------- | ---------|
 | Mean Error | 2.53 cm   |    2.28  cm | 4.07 cm |
