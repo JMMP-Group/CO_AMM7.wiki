@@ -224,7 +224,7 @@ Here we compare it to the the reference of SF12 Rmax 0.24
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/2013_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/STATS_2013_AMM7_M2.png)
 
-The RMSE is is similar to SF12 with an rmax of 10, **13.439 cm** versus **13.269 cm**, btu wher eit is different to SF12 RMAX 24 is a bit different. The Noorth Sea cose is actually pretty similar to SF12 RMAX 24 which iss not the case for SF12 RMAX 10.
+The RMSE is is similar to SF12 with an rmax of 10, **13.439 cm** versus **13.269 cm**, but wher it is different to SF12 RMAX 24 is a bit different. The North Sea coast is actually pretty similar to SF12 RMAX 24 which iss not the case for SF12 RMAX 10.
 Indeed the Mean errors for M2 Amplitude are 
 
 |  Type | SF12 RMAX 24 | SF12 RMAX 10| ME RMAX 07 |
@@ -240,3 +240,11 @@ As expected much less difference in North Sea, Irish Sea, etc but larger differe
 ## SZ 15 Constituents
 <a name="sz_L51_r10_s21_15"></a>
 ### sz_L51_r10_s21 15 constituents
+
+
+Here we revisit the SZ r10 S21 case with 15 constituents.
+
+
+The M2 mp and phase care compared to the reference SF12 RMAX 24 case here:
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_sz_L51_r10_s21_PLOTS/2013_AMM7_M2.png)
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_sz_L51_r10_s21_PLOTS/STATS_2013_AMM7_M2.png)
