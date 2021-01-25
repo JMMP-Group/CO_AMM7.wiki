@@ -223,8 +223,12 @@ Here we compare it to the the reference of SF12 Rmax 0.24
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/STATS_2013_AMM7_M2.png)
 
 The RMSE is is similar to SF12 with an rmax of 10, **13.439 cm** versus **13.269 cm**, btu wher eit is different to SF12 RMAX 24 is a bit different. The Noorth Sea cose is actually pretty similar to SF12 RMAX 24 which iss not the case for SF12 RMAX 10.
-Indeed the Mean errors for M2 AMplitude are 
+Indeed the Mean errors for M2 Amplitude are 
 
 |  Type | SF12 RMAX 24 | SF12 RMAX 10| ME RMAX 07 |
 |------|----------- | ----------- | ---------|
 | Mean Error | 2.53 cm   |    2.28  cm | 4.07 cm |
+so that the ME case tends  have larger errors where the model is already large, whereas the SF12 RMAX 10 case is both underestimating and overestimating by more then SF12 RMAX 24 so ends up with a similar mean error.
+
+The Mean difference in the M2 Amplitude field is:
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_L51_SF12_24_MEs-L51_rmax-0.07.png)
