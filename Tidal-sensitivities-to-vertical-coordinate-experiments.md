@@ -207,3 +207,8 @@ The amplitude  is almost universally worse in spatial plots in Rmax=10 case both
 Weaker in the Irish Sea where Rmax=24 was already weaker, larger in Bristol Channel where it as already larger.
 The direct field differences are here:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_L51_SF12_24_L51_SF12_10.png)
+It is interesting that the changed in the Bristol channel is not as large as seen in earlier experiments of ME  or zps but 
+the difference  in the Irish sea and North Sea coast is larger. It looks like changing from RMAX 24 to 10 has a more broad area of effect.
+So although areas where it over amplifies might bess less then ME or SZ it acquires more difference from obs in other parts of the domain
+
+
