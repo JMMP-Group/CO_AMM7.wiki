@@ -16,6 +16,8 @@
 1. [2 Year year Runs 15 Constituents](#2year)
     1. [SF12 R24 V R10 2 Year 15 Constituents](#L51_SF12_24_V_L51_SF12_10_15)
     1. [MEs-L51_rmax-0.07 15 constituents](#MEs-L51_rmax-0.07_15)
+    1. [SZ_L51_r10_s21 15 constituents](#sz_L51_r10_s21_15)
+
 
 [Click Here for the full set of plots for all constituents and vertical coordinates](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/)
 
@@ -232,4 +234,9 @@ so that the ME case tends  have larger errors where the model is already large, 
 
 The Mean difference in the M2 Amplitude field is:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_L51_SF12_24_MEs-L51_rmax-0.07.png)
-AS expected much less difference in North Sea, Irish Sea, etc but larger difference in the Bristol Channel.
+As expected much less difference in North Sea, Irish Sea, etc but larger difference in the Bristol Channel.
+
+
+## SZ 15 Constituents
+<a name="sz_L51_r10_s21_15"></a>
+### sz_L51_r10_s21 15 constituents
