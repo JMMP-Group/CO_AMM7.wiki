@@ -191,11 +191,11 @@ and smaller tides in the Irish Sea. Clearly we wan to avoid z like stepping if p
 <a name="2year"></a>
 # 2 Year Year Runs with  15 Constituents
 
-Beacsue the experiments are now closer together with the last summer's bug removed and the demonstrated overestimation of M2 when using only 4 constituents, we re-run with 15 constituents as in oper AMM15 for 2 years. Mean Nodal corrections are applied over the 2 years.
+Because the experiments are now closer together with the last summer's bug removed and the demonstrated overestimation of M2 when using only 4 constituents, we re-run with 15 constituents as in oper AMM15 for 2 years. Mean Nodal corrections are applied over the 2 years.
 Note reference density remains 1026 (not 1020 as in 3.6 operation AMM7), use old tidal forcing and op bathy.
 <a name="L51_SF12_24_V_L51_SF12_10_15"></a>
 ## SF12 R24 V R10 15 constituents
-Before revisiting the ME and SZ configurations, we compare the case with SF12 and RMAX=10 (more simlar to wht AMM15 has)
+Before revisiting the ME and SZ configurations, we compare the case with SF12 and RMAX=10 (more similar to what AMM15 has)
 
 We do this as in effect this will be more like the candidate ME and SZ  configurations in terms of imposed steps and are interested if it has similar biases.
 
@@ -203,7 +203,7 @@ Here we show M2 RMAX 24 V RMAX 10
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_L51_SF12_10_PLOTS/2013_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_L51_SF12_10_PLOTS/STATS_2013_AMM7_M2.png)
 
-Here the stats show that the RMAX 10 case in M2 amplitude has an RMSE of *13.269cm* compared to *11.035* of RMAX 24.
+Here the stats show that the RMAX 10 case in M2 amplitude has an RMSE of **13.269 cm** compared to **11.035 cm** of RMAX 24.
 The amplitude  is almost universally worse in spatial plots in Rmax=10 case both for amplitude and phase. 
 Weaker in the Irish Sea where Rmax=24 was already weaker, larger in Bristol Channel where it as already larger.
 The direct field differences are here:
@@ -212,13 +212,19 @@ It is interesting that the change in the Bristol channel is not as large as seen
 the difference  in the Irish sea and North Sea coast is larger. It looks like changing from RMAX 24 to 10 has a more broad area of effect.
 So although areas where it over amplifies might bess less then ME or SZ it acquires more difference from obs in other parts of the domain
 
-## ME 15 Constit
+## ME 15 Constituents
 <a name="MEs-L51_rmax-0.07_15"></a>
 ### MEs-L51_rmax-0.07 15 constituents
-WE revisit the ME L51 RMAX 0.07 cas but with the 15 constituents
+WE revisit the ME L51 RMAX 0.07 case but with the 15 constituents
 
 Here we compare it to the the reference of SF12 Rmax 0.24 
 
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/2013_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_MEs-L51_rmax-0.07_v2_PLOTS/STATS_2013_AMM7_M2.png)
 
+The RMSE is is similar to SF12 with an rmax of 10, **13.439 cm** versus **13.269 cm**, btu wher eit is different to SF12 RMAX 24 is a bit different. The Noorth Sea cose is actually pretty similar to SF12 RMAX 24 which iss not the case for SF12 RMAX 10.
+Indeed the Mean errors for M2 AMplitude are 
+
+| SF12 RMAX 24 | SF12 RMAX 10| ME RMAX 07 |
+| ----------- | ----------- | ---------|
+| 2.53 cm   |    2.28  cm | 4.07 cm |
