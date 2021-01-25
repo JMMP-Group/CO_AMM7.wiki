@@ -248,3 +248,16 @@ Here we revisit the SZ r10 S21 case with 15 constituents.
 The M2 mp and phase care compared to the reference SF12 RMAX 24 case here:
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_sz_L51_r10_s21_PLOTS/2013_AMM7_M2.png)
 ![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/L51_SF12_24_V_sz_L51_r10_s21_PLOTS/STATS_2013_AMM7_M2.png)
+
+This fills out the error table for amplitude:
+|  Type | SF12 RMAX 24 | SF12 RMAX 10| ME RMAX 07 | SZ R10 S21 |
+|------|----------- | ----------- | ---------| ---- |
+| Mean Error | 2.53 cm   |    2.28  cm | 4.07 cm | 3.84 cm |
+| RMSE | 11.035 cm | 13.269 cm | 13.439 cm | 12.689 cm| 
+
+So of the long runs for M2 ampl it is the closes to the reference though still roughly RMSE 2 cm worse.
+
+It has similar patterns of difference to SF12 RMAX 24 as the ME case with it tending to over do the amplitude in Bristol Channetl etc.
+
+The Direct field difference with SF12 Rmax 24 is : 
+![](http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tide_exps/M2_HARM_DIFF_L51_SF12_24_SZ_L51_R10_S21.png)
