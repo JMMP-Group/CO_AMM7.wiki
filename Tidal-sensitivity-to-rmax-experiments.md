@@ -21,7 +21,8 @@ Experiment table is the following:
 
 ## 3. RESULTS
 
-### 3.1 M2 GENERAL STATISTICS
+### 3.1 M2 GENERAL ASSESSMENT STATISTICS
+The following table presents the average Mean Error (ME) and Root Mean Square Error (RMSE) of M2 amplitude and phase values computed from tidal harmonic analysis of model SSH wrt the value computed from buoy measured SSH timeseries at particular locations in the NWS (see the plots in the next sections for a scatter plot of the different bouy locations and ME and RMSE values). 
 
 | EXP NAME         | AMP ME (cm) | AMP RMSE (cm) | PHASE ME (deg) | PHASE RMSE (deg) |
 | -----------------|:-----------:| -------------:| --------------:| ----------------:|
