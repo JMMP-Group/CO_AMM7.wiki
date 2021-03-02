@@ -38,4 +38,6 @@ The following table presents the average Mean Error (ME) and Root Mean Square Er
 
 ### 3.2 M2 ASSESSMENT PLOTS
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/hpge_sensitivity/CO6.2_SF12_sf_CO5_Umax.png" width="400" height="200" />
+#### 3.2.1 EXP 1
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp1_2014_AMM7_M2.png" width="400" height="200" />
