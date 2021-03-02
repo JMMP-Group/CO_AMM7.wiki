@@ -31,8 +31,8 @@ The following table presents the average Mean Error (ME) and Root Mean Square Er
 | exp2             | 5.589       | 11.179        | -2.287         | 13.025           |
 | exp3             | 4.555       | 13.045        | 4.354          | 14.896           |
 | exp4             | 5.659       | 11.278        | -2.260         | 12.978           |
-| exp5             |             |               |                |                  |
-| exp6             |             |               |                |                  |
+| exp5             | 3.530       | 10.693        | 2.723          | 13.400           |
+| exp6             | 4.050       | 9.866         | -0.163         | 13.363           |
 | exp7             |             |               |                |                  |
 | exp8             |             |               |                |                  |
 
