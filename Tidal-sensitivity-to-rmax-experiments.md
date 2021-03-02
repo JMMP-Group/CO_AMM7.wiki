@@ -42,3 +42,18 @@ The following table presents the average Mean Error (ME) and Root Mean Square Er
 
 <img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp1_2014_AMM7_M2.png" width="1000" height="500" />
 <img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp1_STATS_2014_AMM7_M2.png" width="1000" height="500" />
+
+#### 3.2.1 EXP 2
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp2_2014_AMM7_M2.png" width="1000" height="500" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp2_STATS_2014_AMM7_M2.png" width="1000" height="500" />
+
+#### 3.2.1 EXP 3
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp3_2014_AMM7_M2.png" width="1000" height="500" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp3_STATS_2014_AMM7_M2.png" width="1000" height="500" />
+
+#### 3.2.1 EXP 4
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp4_2014_AMM7_M2.png" width="1000" height="500" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp4_STATS_2014_AMM7_M2.png" width="1000" height="500" />
