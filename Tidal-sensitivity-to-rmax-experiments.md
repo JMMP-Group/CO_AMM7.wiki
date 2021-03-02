@@ -1,9 +1,10 @@
 # Sensitivity of tides to the rmax value on the shelf
 
-## 1. INTRODUCTION
+## 1. AIM OF THE EXPERIMENTS
 
-### 1.1 Aim 
 The aim of this set of experiments is to explore the sensitivity of tidal dynamics to the value of rmax used to define the envelope on the shelf. The results of this set of experiments are of interest for hybrid sz and MEs vertical discretization schemes. In order to save time, experiments are condcuted only for the sz vartical scheme. 
+
+## 2. EXPERIMENTS SETUP
 
 Experiment table is the following:  
 
@@ -18,3 +19,20 @@ Experiment table is the following:
 | exp7     | NO SMOOTHING    | 0.24          | 26          |
 | exp8     | 0.24            | 0.24          | 26          |
 
+## 3. RESULTS
+
+### 3.1 M2 GENERAL STATISTICS
+
+| EXP NAME  | AMP ME | AMP RMSE | PHASE ME | PHASE RMSE |
+| ----------|:------:| --------:| --------:| ----------:|
+| sf12-0.24 | 3.242  | 11.380   | 2.775    | 13.934     |
+| exp1      | 4.573  | 13.118   | 4.189    | 14.983     |
+| exp2      | 5.589  | 11.179   | -2.287   | 13.025     |
+| exp3      | 4.555  | 13.045   | 4.354    | 14.896     |
+| exp4      |        |          |          |            |
+| exp5      |        |          |          |            |
+| exp6      |        |          |          |            |
+| exp7      |        |          |          |            |
+| exp8      |        |          |          |            |
+
+### 3.2 M2 ASSESSMENT PLOTS
