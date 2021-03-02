@@ -3,7 +3,7 @@
 ## 1. INTRODUCTION
 
 ### 1.1 Aim 
-The aim of this set of experiments is to explore the sensitivity of tidal dynamics to the value of rmax used to define the envelope on the shelf. Therefore, the results of this set of experiments are important for hybrid sz and MEs vertical discretization schemes. In order to save time, experiments are condcuted only for sz vartical scheme. 
+The aim of this set of experiments is to explore the sensitivity of tidal dynamics to the value of rmax used to define the envelope on the shelf. The results of this set of experiments are of interest for hybrid sz and MEs vertical discretization schemes. In order to save time, experiments are condcuted only for the sz vartical scheme. 
 
 Experiment table is the following:  
 
