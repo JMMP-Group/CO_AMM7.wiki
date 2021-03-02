@@ -40,4 +40,4 @@ The following table presents the average Mean Error (ME) and Root Mean Square Er
 
 #### 3.2.1 EXP 1
 
-<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp1_2014_AMM7_M2.png" width="2000" height="400" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp1_2014_AMM7_M2.png" width="5000" height="400" />
