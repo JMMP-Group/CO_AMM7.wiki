@@ -87,7 +87,7 @@ The following table presents the average Mean Error (ME) and Root Mean Square Er
 | EXP NAME         | Bathymetry rmax | Envelope rmax | Num. Levels | Max Depth |
 | -----------------|:---------------:| -------------:| -----------:| ---------:|
 | sz_r24_26        | NO SMOOTHING    | 0.24          | 26          | 491       |
-| MEs_r24-07-04    | NO SMOOTHING    | 0.24          | 25          | 250       |
+| MEs_r24-07-04    | NO SMOOTHING    | 0.24          | 24          | 250       |
 
 ### 4.2 RESULTS
 
