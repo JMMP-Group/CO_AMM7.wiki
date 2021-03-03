@@ -26,15 +26,15 @@ The following table presents the average Mean Error (ME) and Root Mean Square Er
 
 | EXP NAME         | AMP ME (cm) | AMP RMSE (cm) | PHASE ME (deg) | PHASE RMSE (deg) |
 | -----------------|:-----------:| -------------:| --------------:| ----------------:|
-| sf12-0.24 (CTRL) | 3.242       | 11.380        | 2.775          | 13.934           |
-| exp1             | 4.573       | 13.118        | 4.189          | 14.983           |
-| exp2             | 5.589       | 11.179        | -2.287         | 13.025           |
-| exp3             | 4.555       | 13.045        | 4.354          | 14.896           |
-| exp4             | 5.659       | 11.278        | -2.260         | 12.978           |
-| exp5             | 3.530       | 10.693        | 2.723          | 13.400           |
-| exp6             | 4.050       | 9.866         | -0.163         | 13.363           |
-| exp7             | 3.590       | 10.636        | 2.717          | 13.427           |
-| exp8             | 4.203       | 9.914         | -0.315         | 13.364           |
+| sf12-0.24 (CTRL) | 3.2         | 11.4          | 2.8            | 13.9             |
+| exp1             | 4.6         | 13.1          | 4.2            | 15.0             |
+| exp2             | 5.6         | 11.2          | -2.3           | 13.0             |
+| exp3             | 4.6         | 13.1          | 4.4            | 14.9             |
+| exp4             | 5.7         | 11.3          | -2.3           | 13.0             |
+| exp5             | 3.5         | 10.7          | 2.7            | 13.4             |
+| exp6             | 4.1         | 9.9           | -0.2           | 13.4             |
+| exp7             | 3.6         | 10.6          | 2.7            | 13.4             |
+| exp8             | 4.2         | 9.9           | -0.3           | 13.4             |
 
 ### 3.2 M2 ASSESSMENT PLOTS
 
@@ -77,3 +77,30 @@ The following table presents the average Mean Error (ME) and Root Mean Square Er
 
 <img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp8_2014_AMM7_M2.png" width="1000" height="500" />
 <img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp8_STATS_2014_AMM7_M2.png" width="1000" height="500" />
+
+## 4. sz vs MEs
+
+### 4.1 EXPERIMENTS SETUP
+
+| EXP NAME         | Bathymetry rmax | Envelope rmax | Num. Levels | Max Depth |
+| -----------------|:---------------:| -------------:| -----------:| ---------:|
+| sz_r24_26        | NO SMOOTHING    | 0.24          | 26          | 200       |
+| MEs_r24-07-04    | NO SMOOTHING    | 0.24          | 25          | 250       |
+
+### 4.2 RESULTS
+
+| EXP NAME         | AMP ME (cm) | AMP RMSE (cm) | PHASE ME (deg) | PHASE RMSE (deg) |
+| -----------------|:-----------:| -------------:| --------------:| ----------------:|
+| sf12-0.24 (CTRL) | 3.2         | 11.4          | 2.8            | 13.9             |
+| sz_r24_26        | 3.6         | 10.6          | 2.7            | 13.4             |
+| MEs_r24-07-04    | 3.8         | 11.2          | 2.6            | 13.8             |
+
+#### sz_r24_26        
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp7_2014_AMM7_M2.png" width="1000" height="500" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/exp7_STATS_2014_AMM7_M2.png" width="1000" height="500" />
+
+#### MEs_r24-07-04       
+
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/MEs_L51-r24-07_opt_v2_2014_AMM7_M2.png" width="1000" height="500" />
+<img src="http://gws-access.jasmin.ac.uk/public/jmmp_collab/AMM7/outputs/tides_rmax/MEs_L51-r24-07_opt_v2_STATS_2014_AMM7_M2.png" width="1000" height="500" />
