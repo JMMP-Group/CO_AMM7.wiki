@@ -8,16 +8,18 @@ The aim of this set of experiments is to explore the sensitivity of tidal dynami
 
 Experiment table is the following:  
 
-| EXP NAME | Bathymetry rmax | Envelope rmax | Num. Levels |
-| ---------|:---------------:| -------------:| -----------:|
-| exp1     | NO SMOOTHING    | 0.10          | 21          |
-| exp2     | 0.10            | 0.10          | 21          |
-| exp3     | NO SMOOTHING    | 0.10          | 26          |
-| exp4     | 0.10            | 0.10          | 26          |
-| exp5     | NO SMOOTHING    | 0.24          | 21          |
-| exp6     | 0.24            | 0.24          | 21          |
-| exp7     | NO SMOOTHING    | 0.24          | 26          |
-| exp8     | 0.24            | 0.24          | 26          |
+| EXP NAME | Bathymetry rmax | Envelope rmax | Num. Levels | Max Depth s-lev (m) (*)|
+| ---------|:---------------:| -------------:| -----------:| ----------------------:|
+| exp1     | NO SMOOTHING    | 0.10          | 21          | 225                    |
+| exp2     | 0.10            | 0.10          | 21          | 225                    |
+| exp3     | NO SMOOTHING    | 0.10          | 26          | 491                    | 
+| exp4     | 0.10            | 0.10          | 26          | 491                    |
+| exp5     | NO SMOOTHING    | 0.24          | 21          | 225                    |
+| exp6     | 0.24            | 0.24          | 21          | 225                    |
+| exp7     | NO SMOOTHING    | 0.24          | 26          | 491                    |
+| exp8     | 0.24            | 0.24          | 26          | 491                    |
+
+(*) This is the depth of the 22nd (27th) W-level for the configuration with 21 (26) s-levels.
 
 ## 3. RESULTS
 
