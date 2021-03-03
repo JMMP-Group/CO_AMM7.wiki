@@ -33,8 +33,8 @@ The following table presents the average Mean Error (ME) and Root Mean Square Er
 | exp4             | 5.659       | 11.278        | -2.260         | 12.978           |
 | exp5             | 3.530       | 10.693        | 2.723          | 13.400           |
 | exp6             | 4.050       | 9.866         | -0.163         | 13.363           |
-| exp7             |             |               |                |                  |
-| exp8             |             |               |                |                  |
+| exp7             | 3.590       | 10.636        | 2.717          | 13.427           |
+| exp8             | 4.203       | 9.914         | -0.315         | 13.364           |
 
 ### 3.2 M2 ASSESSMENT PLOTS
 
