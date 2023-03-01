@@ -15,4 +15,5 @@
           * [Tides and rmax](https://github.com/JMMP-Group/AMM7_zgr/wiki/Tidal-sensitivity-to-rmax-experiments)
        * [Useful References](https://github.com/JMMP-Group/AMM7_zgr/wiki/Useful-References)
     * [CANARI Development Home](https://github.com/JMMP-Group/CO_AMM7/wiki/CANARI-Development-Home)
+        * [01 Compile NEMO v4.2 + create AMM7 configuration](https://github.com/JMMP-Group/CO_AMM7/wiki/01-Compile-NEMO-v4.2---create-AMM7-configuration)
     * [NEMO V4.2 Update Home](https://github.com/JMMP-Group/CO_AMM7/wiki/NEMO-V4.2-Update-Home)
