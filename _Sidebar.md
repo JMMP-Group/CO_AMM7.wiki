@@ -1,7 +1,7 @@
 # Contents
 
 * Wiki Home
-   * [Vertical Coordinates Development Home](https://github.com/JMMP-Group/AMM7_zgr/wiki)
+    * [Vertical Coordinates Development Home](https://github.com/JMMP-Group/AMM7_zgr/wiki)
        * [Experiment Design](https://github.com/JMMP-Group/AMM7_zgr/wiki/Experiment-Design)
        * [Ideas](https://github.com/JMMP-Group/AMM7_zgr/wiki/Thoughts-and-Ideas)
        * [Diagnostics](https://github.com/JMMP-Group/AMM7_zgr/wiki/Diagnostics)
