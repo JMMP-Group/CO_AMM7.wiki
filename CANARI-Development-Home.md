@@ -1,0 +1,1 @@
+This section of the Wiki (in progress) is devoted to documenting the setup up of a 1960-present (ish) AMM7 simulation using NEMO V4.2.0.
