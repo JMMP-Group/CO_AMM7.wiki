@@ -1,0 +1,1 @@
+Home for documentation of the updating of the AMM7 configuration from V4.0.2 to V4.2
