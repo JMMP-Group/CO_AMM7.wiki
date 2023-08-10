@@ -14,8 +14,11 @@
           * [Closed and open boundary condition sensitivity](https://github.com/JMMP-Group/AMM7_zgr/wiki/Closed-and-open-boundary-condition-sensitivity)
           * [Tides and rmax](https://github.com/JMMP-Group/AMM7_zgr/wiki/Tidal-sensitivity-to-rmax-experiments)
        * [Useful References](https://github.com/JMMP-Group/AMM7_zgr/wiki/Useful-References)
+<details>
+  <summary>ANARI Development Home</summary>
     * [CANARI Development Home](https://github.com/JMMP-Group/CO_AMM7/wiki/CANARI-Development-Home)
         * [01 Compile NEMO v4.2 + create AMM7 configuration](https://github.com/JMMP-Group/CO_AMM7/wiki/01-Compile-NEMO-v4.2---create-AMM7-configuration)
         * [02 Run it unforced](https://github.com/JMMP-Group/CO_AMM7/wiki/02-Run-it-unforced)
+</details>
     * [NEMO V4.2 Update Home](https://github.com/JMMP-Group/CO_AMM7/wiki/NEMO-V4.2-Update-Home)
         * [01 Unforced](https://github.com/JMMP-Group/CO_AMM7/wiki/01-Unforced)
