@@ -30,17 +30,17 @@ echo 'AMM7 OCE' >> $NEMO_DIR/cfgs/work_cfgs.txt
 ```
 echo 'bld::tool::fppkeys key_nosignedzero key_xios key_qco' >> $AMM7_DIR/cpp_AMM7.fcm 
 ```
-4. Load modules for the GNU compiler and compile NEMO while creating AMM7. Note that in general you need to first compile a version of XIOS (trunk recommended for V4.2) and compile NEMO linking to this install of XIOS. When you run a NEMO simulation you must use the same installation of XIOS. We can, however, skip installing XIOS on Archer2 if we choose because there is a shared version available on Archer2 that we can use and NEMO v4.2 helpfully ships with the compiler configuration files to use this shared version of XIOS. If you go down this route, as we do here, you can choose between the Cray and GNU compilers. Here we use the GNU option. See `/work/n01/shared/nemo/` for the shared XIOS versions and `$NEMO_DIR/arch/NOC/` for the compiler config files. 
+4. Load modules for the GNU compiler and compile NEMO while creating AMM7. Note that in general you need to first compile a version of XIOS (trunk recommended for V4.2) and compile NEMO linking to this install of XIOS. When you run a NEMO simulation you must use the same installation of XIOS. We can, however, skip installing XIOS on Archer2 if we choose because there is a shared version available on Archer2 that we can use. If you go down this route, as we do here, you can choose between the Cray and GNU compilers. Here we use the GNU option. See `/work/n01/shared/nemo/` for the shared XIOS versions and `$NEMO_DIR/arch/NOC/` for the compiler config files. First get the latest compiler option files, then load modules, then compile:
 ```
-module swap PrgEnv-cray/8.0.0 PrgEnv-gnu/8.1.0
-module swap craype-network-ofi craype-network-ucx 
-module swap cray-mpich cray-mpich-ucx 
-module load cray-hdf5-parallel/1.12.0.7 
-module load cray-netcdf-hdf5parallel/4.7.4.7 
-module load libfabric 
+cp /work/n01/shared/nemo/ARCH/*4.2.fcm $NEMO_DIR/arch/NOC/. 
+
+module swap PrgEnv-cray/8.3.3 PrgEnv-gnu/8.3.3 
+module load cray-mpich/8.1.23 
+module load cray-hdf5-parallel/1.12.2.1 
+module load cray-netcdf-hdf5parallel/4.9.0.1  
 
 cd $NEMO_DIR
-./makenemo -m X86_ARCHER2-GNU -r AMM7 -j 16 
+./makenemo -m X86_ARCHER2-Gnu_4.2 -r AMM7 -j 16 
 ```
 5. Link to XIOS (whenever you recompile NEMO you will need to do this again!)
 ```
