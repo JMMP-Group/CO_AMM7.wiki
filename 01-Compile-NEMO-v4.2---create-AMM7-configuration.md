@@ -44,7 +44,7 @@ cd $NEMO_DIR
 ```
 5. Link to XIOS (whenever you recompile NEMO you will need to do this again!)
 ```
-ln -s /work/n01/shared/nemo/xios-trunk-gnu/bin/xios_server.exe $AMM7_DIR/EXP00/xios_server.exe
+ln -s /work/n01/shared/nemo/XIOS2_Gnu/bin/xios_server.exe $AMM7_DIR/EXP00/xios_server.exe
 ``` 
 ## Make a runnable AMM7 v4.2.0
 1. Get the AMM7 v4.2.0 configuration repository
